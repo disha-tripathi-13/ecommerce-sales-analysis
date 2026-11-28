@@ -1,0 +1,1226 @@
+order_id,order_date,customer_id,product_name,category,quantity,unit_price,discount,region,payment_method
+ORD-10000,2025-11-03,CUST-1176,Stainless Steel Coffee Maker,Kitchen,2.0,116.59,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10001,2025-07-07,CUST-1362,Stainless Steel Coffee Maker,Kitchen,2.0,120.73,0.0,North America,UPI / Digital Wallet
+ORD-10002,2025-11-26,CUST-1157,Running Shoes,Apparel,5.0,93.0,0.0,Europe,PayPal
+ORD-10003,2025-10-09,CUST-1049,Insulated Water Bottle,Sports & Outdoors,1.0,27.32,0.0,Latin America,Credit Card
+ORD-10004,2025-02-15,CUST-1048,Wireless Noise-Canceling Headphones,Electronics,2.0,152.29,0.0,Latin America,Debit Card
+ORD-10005,2025-12-26,CUST-1031,Wireless Noise-Canceling Headphones,Electronics,2.0,151.02,0.1,Asia Pacific,PayPal
+ORD-10006,2025-10-31,CUST-1086,Air Fryer 5L,Kitchen,1.0,109.44,0.1,Latin America,PayPal
+ORD-10007,2025-11-07,CUST-1299,Standing Desk Mat,Home & Office,2.0,49.66,0.2,North America,Credit Card
+ORD-10008,2025-03-03,CUST-1382,4K USB-C Monitor,Electronics,1.0,351.38,0.05,North America,Credit Card
+ORD-10009,2025-07-12,CUST-1262,LED Desk Lamp,Home & Office,2.0,40.39,0.1,Europe,Debit Card
+ORD-10010,2025-06-11,CUST-1380,Insulated Water Bottle,Sports & Outdoors,,28.84,0.05,North America,Credit Card
+ORD-10011,2025-12-14,CUST-1237,Running Shoes,Apparel,2.0,96.78,0.0,Europe,Credit Card
+ORD-10012,2025-09-21,CUST-1327,Stainless Steel Coffee Maker,Kitchen,3.0,122.47,0.05,Europe,Credit Card
+ORD-10013,2025-11-17,CUST-1201,Ergonomic Office Chair,Home & Office,2.0,251.6,0.05,North America,Credit Card
+ORD-10014,2025-07-09,CUST-1443,Mechanical Keyboard,Electronics,1.0,86.68,0.0,Latin America,PayPal
+ORD-10015,2025-04-15,CUST-1106,Standing Desk Mat,Home & Office,1.0,50.7,0.1,North America,Debit Card
+ORD-10016,2025-08-20,CUST-1087,Mechanical Keyboard,Electronics,1.0,92.53,0.05,Latin America,Credit Card
+ORD-10017,2025-01-30,CUST-1023,Stainless Steel Coffee Maker,Kitchen,3.0,122.04,0.05,Europe,Credit Card
+ORD-10018,2025-11-18,CUST-1224,Air Fryer 5L,Kitchen,1.0,108.03,0.0,Europe,UPI / Digital Wallet
+ORD-10019,2025-09-17,CUST-1373,Wireless Noise-Canceling Headphones,Electronics,1.0,151.7,0.2,Latin America,PayPal
+ORD-10020,2025-10-30,CUST-1316,Wireless Noise-Canceling Headphones,Electronics,1.0,154.03,0.0,North America,Credit Card
+ORD-10021,2025-06-05,CUST-1105,4K USB-C Monitor,Electronics,1.0,339.6,0.0,Europe,Credit Card
+ORD-10022,2025-12-24,CUST-1195,Cotton Hoodie,Apparel,2.0,56.82,0.0,Europe,UPI / Digital Wallet
+ORD-10023,2025-12-05,CUST-1068,Air Fryer 5L,Kitchen,3.0,111.21,0.1,Europe,PayPal
+ORD-10024,2025-11-05,CUST-1079,Smart Fitness Watch,Electronics,2.0,198.03,0.0,Latin America,PayPal
+ORD-10025,2025-04-02,CUST-1351,Cotton Hoodie,Apparel,1.0,54.29,0.05,Europe,Credit Card
+ORD-10026,2025-07-18,CUST-1200,LED Desk Lamp,Home & Office,1.0,39.41,0.05,North America,UPI / Digital Wallet
+ORD-10027,2025-01-21,CUST-1078,LED Desk Lamp,Home & Office,1.0,41.43,0.05,Europe,PayPal
+ORD-10028,2025-03-15,CUST-1115,Cotton Hoodie,Apparel,1.0,52.94,0.1,North America,Credit Card
+ORD-10029,2025-10-05,CUST-1209,Wireless Noise-Canceling Headphones,Electronics,2.0,151.24,0.1,Asia Pacific,PayPal
+ORD-10030,2025-10-25,CUST-1037,4K USB-C Monitor,Electronics,1.0,335.48,0.0,North America,PayPal
+ORD-10031,2025-12-24,CUST-1448,Stainless Steel Coffee Maker,Kitchen,2.0,120.14,0.1,Asia Pacific,PayPal
+ORD-10032,2025-05-25,CUST-1171,Smart Fitness Watch,Electronics,2.0,205.37,0.15,North America,UPI / Digital Wallet
+ORD-10033,2025-06-11,CUST-1012,Air Fryer 5L,Kitchen,1.0,108.53,0.0,North America,Credit Card
+ORD-10034,2025-07-19,CUST-1287,4K USB-C Monitor,Electronics,1.0,353.26,0.05,North America,Debit Card
+ORD-10035,2025-03-30,CUST-1402,Wireless Noise-Canceling Headphones,Electronics,,148.87,0.0,Latin America,Credit Card
+ORD-10036,2025-03-04,CUST-1235,Smart Fitness Watch,Electronics,4.0,204.05,0.2,North America,PayPal
+ORD-10037,2025-07-21,CUST-1206,LED Desk Lamp,Home & Office,1.0,40.52,0.0,Europe,Credit Card
+ORD-10038,2025-04-15,CUST-1140,Smart Fitness Watch,Electronics,1.0,196.33,0.15,Asia Pacific,PayPal
+ORD-10039,2025-09-30,CUST-1348,Smart Fitness Watch,Electronics,1.0,206.42,0.0,Asia Pacific,Debit Card
+ORD-10040,2025-07-06,CUST-1405,Running Shoes,Apparel,3.0,94.41,0.2,North America,UPI / Digital Wallet
+ORD-10041,2025-11-19,CUST-1257,Mechanical Keyboard,Electronics,2.0,86.51,0.0,North America,Credit Card
+ORD-10042,2025-10-10,CUST-1084,Ergonomic Office Chair,Home & Office,1.0,258.26,0.15,Europe,PayPal
+ORD-10043,2025-05-20,CUST-1193,Wireless Noise-Canceling Headphones,Electronics,1.0,153.11,0.1,North America,PayPal
+ORD-10044,2025-11-19,CUST-1153,Ergonomic Office Chair,Home & Office,,265.19,0.15,North America,UPI / Digital Wallet
+ORD-10045,2025-11-12,CUST-1328,4K USB-C Monitor,Electronics,2.0,357.76,0.15,Latin America,Credit Card
+ORD-10046,2025-06-18,CUST-1184,Air Fryer 5L,Kitchen,2.0,106.52,0.05,Latin America,Credit Card
+ORD-10047,2025-05-10,CUST-1254,Smart Fitness Watch,Electronics,1.0,195.93,0.15,North America,Credit Card
+ORD-10048,2025-10-04,CUST-1332,Running Shoes,Apparel,1.0,94.75,0.1,Asia Pacific,Credit Card
+ORD-10049,2025-03-08,CUST-1259,Cotton Hoodie,Apparel,2.0,55.36,0.0,North America,Credit Card
+ORD-10050,2025-04-04,CUST-1030,Wireless Noise-Canceling Headphones,Electronics,1.0,153.6,0.05,Asia Pacific,Debit Card
+ORD-10051,2025-01-04,CUST-1154,Wireless Noise-Canceling Headphones,Electronics,3.0,152.86,0.0,Europe,Credit Card
+ORD-10052,2025-11-07,CUST-1075,Smart Fitness Watch,Electronics,1.0,198.09,0.1,North America,PayPal
+ORD-10053,2025-09-28,,Air Fryer 5L,Kitchen,3.0,112.8,0.2,Asia Pacific,Credit Card
+ORD-10054,2025-10-12,CUST-1303,Smart Fitness Watch,Electronics,1.0,198.2,0.0,Asia Pacific,PayPal
+ORD-10055,2025-11-05,CUST-1240,Running Shoes,Apparel,3.0,92.95,0.1,Europe,UPI / Digital Wallet
+ORD-10056,2025-07-15,CUST-1136,Insulated Water Bottle,Sports & Outdoors,1.0,27.19,0.05,Latin America,Credit Card
+ORD-10057,2025-08-25,CUST-1113,Yoga Mat Pro,Sports & Outdoors,3.0,43.24,0.0,Europe,UPI / Digital Wallet
+ORD-10058,2025-03-08,CUST-1300,Standing Desk Mat,Home & Office,2.0,48.19,0.05,Asia Pacific,Credit Card
+ORD-10059,2025-02-25,CUST-1185,Travel Backpack,Accessories,2.0,77.35,0.1,North America,Credit Card
+ORD-10060,2025-09-29,CUST-1248,Wireless Noise-Canceling Headphones,Electronics,1.0,149.51,0.0,Europe,Credit Card
+ORD-10061,2025-07-20,CUST-1123,Ergonomic Office Chair,Home & Office,1.0,250.57,0.05,Asia Pacific,PayPal
+ORD-10062,2025-08-24,CUST-1213,Mechanical Keyboard,Electronics,3.0,87.4,0.0,Asia Pacific,Credit Card
+ORD-10063,2025-11-01,CUST-1352,Cotton Hoodie,Apparel,1.0,55.99,0.05,North America,Credit Card
+ORD-10064,2025-09-18,CUST-1407,Stainless Steel Coffee Maker,Kitchen,3.0,120.89,0.0,Asia Pacific,Debit Card
+ORD-10065,2025-08-20,CUST-1391,Yoga Mat Pro,Sports & Outdoors,2.0,43.56,0.05,Europe,UPI / Digital Wallet
+ORD-10066,2025-08-22,CUST-1040,Smart Fitness Watch,Electronics,1.0,205.45,0.0,Latin America,Credit Card
+ORD-10067,2025-05-16,CUST-1304,Travel Backpack,Accessories,5.0,72.28,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10068,2025-01-15,CUST-1046,Standing Desk Mat,Home & Office,2.0,48.06,0.0,Europe,PayPal
+ORD-10069,2025-07-06,CUST-1117,Standing Desk Mat,Home & Office,1.0,48.38,0.0,Europe,Credit Card
+ORD-10070,2025-04-10,CUST-1204,Travel Backpack,Accessories,2.0,77.0,0.1,Europe,UPI / Digital Wallet
+ORD-10071,2025-06-25,CUST-1174,Ergonomic Office Chair,Home & Office,1.0,260.65,0.1,Latin America,Debit Card
+ORD-10072,2025-11-25,CUST-1152,Ergonomic Office Chair,Home & Office,2.0,258.84,0.0,Europe,Debit Card
+ORD-10073,2025-04-18,CUST-1449,Stainless Steel Coffee Maker,Kitchen,1.0,117.37,0.05,North America,Credit Card
+ORD-10074,2025-01-28,CUST-1091,Smart Fitness Watch,Electronics,2.0,203.09,0.0,North America,Credit Card
+ORD-10075,2025-05-07,CUST-1393,Mechanical Keyboard,Electronics,1.0,90.19,0.0,Europe,Credit Card
+ORD-10076,2025-05-12,CUST-1274,Smart Fitness Watch,Electronics,1.0,207.28,0.15,North America,PayPal
+ORD-10077,2025-09-27,CUST-1025,Wireless Noise-Canceling Headphones,Electronics,5.0,153.74,0.1,Europe,Credit Card
+ORD-10078,2025-08-21,CUST-1091,Running Shoes,Apparel,2.0,96.4,0.0,Europe,Credit Card
+ORD-10079,2025-11-06,CUST-1372,Stainless Steel Coffee Maker,Kitchen,2.0,114.67,0.05,North America,Credit Card
+ORD-10080,2025-09-28,CUST-1341,Ergonomic Office Chair,Home & Office,2.0,260.82,0.0,Europe,Credit Card
+ORD-10081,2025-06-25,CUST-1095,Ergonomic Office Chair,Home & Office,1.0,256.52,0.0,Asia Pacific,Credit Card
+ORD-10082,2025-11-14,CUST-1123,LED Desk Lamp,Home & Office,1.0,40.5,0.1, NORTH AMERICA,Debit Card
+ORD-10083,2025-03-21,CUST-1422,Air Fryer 5L,Kitchen,1.0,110.21,0.1,Europe,Credit Card
+ORD-10084,2025-01-11,CUST-1379,Cotton Hoodie,Apparel,1.0,55.25,0.0,North America,Credit Card
+ORD-10085,2025-02-12,CUST-1185,Cotton Hoodie,Apparel,4.0,52.89,0.0,Europe,Credit Card
+ORD-10086,2025-10-18,CUST-1065,Ergonomic Office Chair,Home & Office,1.0,259.6,0.0,North America,Credit Card
+ORD-10087,2025-07-16,CUST-1181,Mechanical Keyboard,Electronics,1.0,88.28,0.0,North America,PayPal
+ORD-10088,2025-03-18,CUST-1179,LED Desk Lamp,Home & Office,1.0,38.8,0.0,North America,UPI / Digital Wallet
+ORD-10089,2025-07-31,CUST-1049,Stainless Steel Coffee Maker,Kitchen,1.0,123.63,0.2,Europe,PayPal
+ORD-10090,2025-03-14,CUST-1253,LED Desk Lamp,Home & Office,1.0,39.62,0.2,North America,PayPal
+ORD-10091,2025-10-09,CUST-1189,Air Fryer 5L,Kitchen,4.0,111.3,0.0,Latin America,Credit Card
+ORD-10092,2025-07-10,CUST-1276,Stainless Steel Coffee Maker,Kitchen,4.0,115.66,0.0,Latin America,PayPal
+ORD-10093,2025-06-15,CUST-1317,Mechanical Keyboard,Electronics,1.0,87.67,0.1,Europe,Credit Card
+ORD-10094,2025-05-15,CUST-1250,Mechanical Keyboard,Electronics,3.0,87.07,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10095,2025-09-16,CUST-1004,Ergonomic Office Chair,Home & Office,2.0,260.83,0.0,Europe,PayPal
+ORD-10096,2025-06-08,CUST-1411,Wireless Noise-Canceling Headphones,Electronics,1.0,154.57,0.1,Europe,Credit Card
+ORD-10097,2025-02-11,CUST-1253,Smart Fitness Watch,Electronics,2.0,195.9,0.05,North America,Credit Card
+ORD-10098,2025-02-27,CUST-1445,Insulated Water Bottle,Sports & Outdoors,1.0,27.52,0.2,North America,Debit Card
+ORD-10099,2025-12-22,CUST-1076,Ergonomic Office Chair,Home & Office,1.0,266.78,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10100,2025-12-09,CUST-1358,4K USB-C Monitor,Electronics,1.0,344.43,0.1,North America,UPI / Digital Wallet
+ORD-10101,2025-10-10,CUST-1233,Stainless Steel Coffee Maker,Kitchen,1.0,121.83,0.0,North America,UPI / Digital Wallet
+ORD-10102,2025-05-01,CUST-1417,Insulated Water Bottle,Sports & Outdoors,4.0,27.6,0.0,Europe,Credit Card
+ORD-10103,2025-12-24,CUST-1244,4K USB-C Monitor,Electronics,1.0,353.21,0.05,North America,Credit Card
+ORD-10104,2025-11-05,CUST-1088,Running Shoes,Apparel,1.0,96.6,0.2,Europe,Debit Card
+ORD-10105,2025-10-16,CUST-1294,Cotton Hoodie,Apparel,2.0,53.24,0.15,Europe,Credit Card
+ORD-10106,2025-07-11,CUST-1433,Stainless Steel Coffee Maker,Kitchen,2.0,115.77,0.0,North America,Credit Card
+ORD-10107,2025-05-04,CUST-1247,Air Fryer 5L,Kitchen,2.0,110.42,0.1,Asia Pacific,Credit Card
+ORD-10108,2025-02-16,CUST-1384,Wireless Noise-Canceling Headphones,Electronics,2.0,145.17,0.05,Europe,Credit Card
+ORD-10109,2025-12-08,,Cotton Hoodie,Apparel,3.0,53.17,0.05,North America,Debit Card
+ORD-10110,2025-07-14,CUST-1341,Ergonomic Office Chair,Home & Office,2.0,254.71,0.05,North America,Credit Card
+ORD-10111,2025-04-05,CUST-1338,Cotton Hoodie,Apparel,3.0,55.92,0.1,Europe,Credit Card
+ORD-10112,2025-05-17,CUST-1179,Stainless Steel Coffee Maker,Kitchen,4.0,121.31,0.0,North America,Credit Card
+ORD-10113,2025-08-29,CUST-1177,Wireless Noise-Canceling Headphones,Electronics,1.0,147.19,0.05,North America,Credit Card
+ORD-10114,2025-03-25,CUST-1170,Wireless Noise-Canceling Headphones,Electronics,3.0,147.04,0.05,North America,Debit Card
+ORD-10115,2025-11-26,CUST-1029,Insulated Water Bottle,Sports & Outdoors,1.0,26.89,0.2,Asia Pacific,PayPal
+ORD-10116,2025-10-30,CUST-1303,Stainless Steel Coffee Maker,Kitchen,1.0,118.5,0.05,North America,UPI / Digital Wallet
+ORD-10117,2025-10-17,CUST-1344,Wireless Noise-Canceling Headphones,Electronics,2.0,155.01,0.2,Europe,PayPal
+ORD-10118,2025-07-05,CUST-1012,Insulated Water Bottle,Sports & Outdoors,1.0,28.26,0.15,North America,PayPal
+ORD-10119,2025-09-15,CUST-1352,Running Shoes,Apparel,1.0,93.25,0.05,North America,Credit Card
+ORD-10120,2025-08-31,CUST-1144,Standing Desk Mat,Home & Office,2.0,49.29,0.0,North America,UPI / Digital Wallet
+ORD-10121,2025-09-23,CUST-1168,LED Desk Lamp,Home & Office,1.0,38.44,0.0,Asia Pacific,Credit Card
+ORD-10122,2025-02-10,CUST-1006,Wireless Noise-Canceling Headphones,Electronics,4.0,148.04,0.1,Asia Pacific,Debit Card
+ORD-10123,2025-06-28,CUST-1408,Yoga Mat Pro,Sports & Outdoors,2.0,43.61,0.05,North America,Credit Card
+ORD-10124,2025-01-20,CUST-1418,Mechanical Keyboard,Electronics,2.0,89.17,0.1,Asia Pacific,Credit Card
+ORD-10125,2025-07-28,CUST-1093,Running Shoes,Apparel,1.0,97.66,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-10126,2025-05-27,CUST-1145,Ergonomic Office Chair,Home & Office,4.0,253.98,0.05,North America,Credit Card
+ORD-10127,2025-03-11,CUST-1176,Stainless Steel Coffee Maker,Kitchen,1.0,121.48,0.2,North America,UPI / Digital Wallet
+ORD-10128,2025-02-19,CUST-1198,Mechanical Keyboard,Electronics,2.0,92.63,0.1,North America,PayPal
+ORD-10129,2025-09-01,CUST-1084,Smart Fitness Watch,Electronics,1.0,199.21,0.0,Asia Pacific,PayPal
+ORD-10130,2025-03-22,CUST-1448,Yoga Mat Pro,Sports & Outdoors,2.0,43.78,0.0,Europe,Credit Card
+ORD-10131,2025-12-13,CUST-1123,Standing Desk Mat,Home & Office,1.0,48.28,0.0,Europe,Credit Card
+ORD-10132,2025-08-30,,Stainless Steel Coffee Maker,Kitchen,1.0,122.82,0.0,Europe,UPI / Digital Wallet
+ORD-10133,2025-06-02,CUST-1192,Travel Backpack,Accessories,1.0,77.05,0.0,Asia Pacific,Debit Card
+ORD-10134,2025-09-02,CUST-1268,Travel Backpack,Accessories,1.0,77.97,0.1,North America,Credit Card
+ORD-10135,2025-01-11,CUST-1078,Running Shoes,Apparel,1.0,96.61,0.1,Europe,Debit Card
+ORD-10136,2025-12-21,CUST-1136,Smart Fitness Watch,Electronics,3.0,193.97,0.0,North America,PayPal
+ORD-10137,07/24/2025,CUST-1159,Stainless Steel Coffee Maker,Kitchen,1.0,122.96,0.0,North America,Credit Card
+ORD-10138,2025-11-06,CUST-1025,Running Shoes,Apparel,1.0,95.77,0.2,Latin America,Credit Card
+ORD-10139,2025-02-09,CUST-1322,Ergonomic Office Chair,Home & Office,2.0,261.16,0.0,North America,Credit Card
+ORD-10140,2025-07-26,CUST-1215,Wireless Noise-Canceling Headphones,Electronics,5.0,144.47,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10141,2025-07-27,CUST-1305,Yoga Mat Pro,Sports & Outdoors,,46.57,0.0,North America,PayPal
+ORD-10142,2025-12-16,CUST-1445,Standing Desk Mat,Home & Office,1.0,50.4,0.05,North America,Credit Card
+ORD-10143,2025-08-26,CUST-1037,Stainless Steel Coffee Maker,Kitchen,3.0,114.5,0.0,North America,Credit Card
+ORD-10144,2025-07-20,CUST-1116,Travel Backpack,Accessories,2.0,72.55,0.1,Europe,Credit Card
+ORD-10145,2025-05-02,CUST-1250,Air Fryer 5L,Kitchen,1.0,113.66,0.2,Asia Pacific,UPI / Digital Wallet
+ORD-10146,2025-05-27,CUST-1105,LED Desk Lamp,Home & Office,2.0,38.74,0.15,North America,Credit Card
+ORD-10147,2025-08-08,CUST-1029,Ergonomic Office Chair,Home & Office,1.0,260.87,0.0,Asia Pacific,Debit Card
+ORD-10148,2025-07-07,CUST-1368,LED Desk Lamp,Home & Office,1.0,39.45,0.1,North America,Credit Card
+ORD-10149,2025-01-11,CUST-1126,Smart Fitness Watch,Electronics,1.0,194.21,0.1,Asia Pacific,PayPal
+ORD-10150,2025-11-18,CUST-1156,Yoga Mat Pro,Sports & Outdoors,3.0,44.78,0.1,North America,PayPal
+ORD-10151,2025-12-06,CUST-1218,Running Shoes,apparel ,1.0,92.21,0.05,North America,Credit Card
+ORD-10152,2025-03-09,CUST-1296,Mechanical Keyboard,Electronics,4.0,89.95,0.0,North America,Credit Card
+ORD-10153,2025-08-20,CUST-1404,Mechanical Keyboard,Electronics,3.0,88.39,0.0,North America,PayPal
+ORD-10154,2025-02-22,CUST-1230,Running Shoes,Apparel,3.0,93.26,0.15, EUROPE,UPI / Digital Wallet
+ORD-10155,2025-10-01,CUST-1249,Wireless Noise-Canceling Headphones,Electronics,1.0,147.7,0.0,Asia Pacific,Credit Card
+ORD-10156,2025-05-07,CUST-1134,Standing Desk Mat,Home & Office,2.0,49.41,0.0,North America,PayPal
+ORD-10157,2025-09-26,CUST-1033,LED Desk Lamp,Home & Office,1.0,41.43,0.0,North America,Debit Card
+ORD-10158,2025-10-19,CUST-1310,Insulated Water Bottle,Sports & Outdoors,1.0,28.46,0.2,Europe,PayPal
+ORD-10159,2025-11-02,CUST-1319,Smart Fitness Watch,Electronics,3.0,193.67,0.05,Europe,Credit Card
+ORD-10160,2025-02-22,CUST-1072,Air Fryer 5L,Kitchen,2.0,111.21,0.0,North America,Credit Card
+ORD-10161,2025-12-11,CUST-1086,Ergonomic Office Chair,Home & Office,2.0,255.95,0.0,North America,Credit Card
+ORD-10162,2025-04-16,CUST-1005,Air Fryer 5L,Kitchen,2.0,112.25,0.05,Europe,PayPal
+ORD-10163,2025-01-18,CUST-1434,Wireless Noise-Canceling Headphones,Electronics,1.0,147.82,0.05,North America,UPI / Digital Wallet
+ORD-10164,2025-08-20,CUST-1415,LED Desk Lamp,Home & Office,1.0,38.47,0.2,Asia Pacific,Credit Card
+ORD-10165,2025-06-11,CUST-1028,Standing Desk Mat,Home & Office,2.0,49.68,0.0,Latin America,UPI / Digital Wallet
+ORD-10166,2025-11-19,CUST-1390,4K USB-C Monitor,Electronics,2.0,337.43,0.0,North America,Debit Card
+ORD-10167,2025-11-13,,Smart Fitness Watch,electronics ,1.0,204.81,0.0,Europe,PayPal
+ORD-10168,2025-05-22,CUST-1399,Smart Fitness Watch,Electronics,2.0,195.56,0.15,North America,Debit Card
+ORD-10169,2025-12-20,CUST-1228,Mechanical Keyboard,Electronics,,88.55,0.0,North America,Credit Card
+ORD-10170,2025-05-11,CUST-1406,Wireless Noise-Canceling Headphones,Electronics,1.0,148.07,0.05,Asia Pacific,Credit Card
+ORD-10171,2025-08-05,CUST-1234,Cotton Hoodie,Apparel,3.0,55.76,0.0,North America,PayPal
+ORD-10172,2025-04-27,CUST-1400,Ergonomic Office Chair,Home & Office,2.0,251.05,0.05,Asia Pacific,Credit Card
+ORD-10173,2025-12-16,CUST-1015,Yoga Mat Pro,Sports & Outdoors,1.0,45.22,0.0,Europe,Credit Card
+ORD-10174,2025-03-19,CUST-1081,Travel Backpack,Accessories,1.0,75.5,0.1,Europe,Credit Card
+ORD-10175,2025-01-21,CUST-1156,Wireless Noise-Canceling Headphones,Electronics,2.0,151.76,0.0,North America,PayPal
+ORD-10176,2025-07-06,CUST-1390,Air Fryer 5L,Kitchen,1.0,107.03,0.0,Asia Pacific,Credit Card
+ORD-10177,2025-12-30,CUST-1384,Running Shoes,Apparel,1.0,94.66,0.0,North America,UPI / Digital Wallet
+ORD-10178,2025-12-05,CUST-1299,Air Fryer 5L,Kitchen,4.0,107.37,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10179,2025-10-26,CUST-1251,LED Desk Lamp,Home & Office,2.0,39.25,0.05,Latin America,Credit Card
+ORD-10180,2025-12-05,CUST-1111,LED Desk Lamp,Home & Office,1.0,41.36,0.1,Latin America,Credit Card
+ORD-10181,2025-12-06,CUST-1333,Wireless Noise-Canceling Headphones,Electronics,1.0,144.82,0.0,Europe,PayPal
+ORD-10182,2025-08-07,CUST-1367,Stainless Steel Coffee Maker,Kitchen,3.0,119.15,0.05,Latin America,Debit Card
+ORD-10183,2025-05-21,CUST-1365,Travel Backpack,Accessories,1.0,72.79,0.05,North America,PayPal
+ORD-10184,2025-11-03,CUST-1196,Travel Backpack,Accessories,1.0,76.71,0.0,North America,Credit Card
+ORD-10185,2025-09-27,CUST-1279,Wireless Noise-Canceling Headphones,Electronics,1.0,151.9,0.15,Asia Pacific,Credit Card
+ORD-10186,2025-06-12,CUST-1392,Insulated Water Bottle,Sports & Outdoors,1.0,28.95,0.0,Europe,Credit Card
+ORD-10187,2025-02-15,CUST-1395,Mechanical Keyboard,Electronics,3.0,87.69,0.05,Europe,UPI / Digital Wallet
+ORD-10188,2025-10-26,CUST-1198,Cotton Hoodie,Apparel,1.0,55.42,0.05,North America,Credit Card
+ORD-10189,2025-04-30,CUST-1004,Wireless Noise-Canceling Headphones,Electronics,1.0,154.54,0.0,North America,Credit Card
+ORD-10190,2025-12-16,CUST-1422,Cotton Hoodie,Apparel,1.0,55.84,0.1,Asia Pacific,Credit Card
+ORD-10191,2025-04-21,CUST-1369,Running Shoes,Apparel,2.0,97.15,0.0,North America,UPI / Digital Wallet
+ORD-10192,2025-03-01,CUST-1116,Smart Fitness Watch,Electronics,4.0,204.62,0.15,North America,Debit Card
+ORD-10193,2025-11-19,CUST-1203,Wireless Noise-Canceling Headphones,Electronics,1.0,151.43,0.0,Asia Pacific,Debit Card
+ORD-10194,2025-03-15,CUST-1226,Running Shoes,Apparel,1.0,95.4,0.0,Latin America,Credit Card
+ORD-10195,2025-03-26,CUST-1201,Smart Fitness Watch,Electronics,1.0,206.53,0.05,Europe,Debit Card
+ORD-10196,2025-09-05,CUST-1037,Stainless Steel Coffee Maker,Kitchen,4.0,119.6,0.05,Europe,PayPal
+ORD-10197,2025-12-01,CUST-1377,Cotton Hoodie,Apparel,2.0,53.72,0.1,Europe,Debit Card
+ORD-10198,2025-04-02,CUST-1238,Stainless Steel Coffee Maker,Kitchen,1.0,115.47,0.05,North America,Debit Card
+ORD-10199,2025-05-19,CUST-1274,Ergonomic Office Chair,Home & Office,3.0,266.34,0.1,Asia Pacific,Credit Card
+ORD-10200,2025-11-04,CUST-1435,LED Desk Lamp,Home & Office,1.0,40.2,0.05,North America,PayPal
+ORD-10201,2025-12-25,CUST-1323,Wireless Noise-Canceling Headphones,Electronics,1.0,155.5,0.1,Europe,Credit Card
+ORD-10202,07/31/2025,CUST-1401,Travel Backpack,Accessories,2.0,75.65,0.2,Latin America,UPI / Digital Wallet
+ORD-10203,2025-03-10,CUST-1340,Mechanical Keyboard,Electronics,1.0,92.14,0.05,Asia Pacific,PayPal
+ORD-10204,2025-01-07,CUST-1305,Smart Fitness Watch,Electronics,1.0,194.45,0.0,Europe,Credit Card
+ORD-10205,2025-04-16,CUST-1049,Mechanical Keyboard,Electronics,3.0,89.31,0.05,North America,Credit Card
+ORD-10206,2025-03-05,CUST-1320,Travel Backpack,Accessories,1.0,72.92,0.1,Asia Pacific,Credit Card
+ORD-10207,2025-10-03,CUST-1266,Wireless Noise-Canceling Headphones,Electronics,1.0,146.69,0.15,Europe,UPI / Digital Wallet
+ORD-10208,2025-03-01,CUST-1073,Running Shoes,Apparel,1.0,97.67,0.05,Europe,UPI / Digital Wallet
+ORD-10209,2025-08-02,CUST-1052,Insulated Water Bottle,Sports & Outdoors,3.0,27.54,0.05,North America,PayPal
+ORD-10210,2025-10-08,CUST-1193,Running Shoes,Apparel,2.0,96.6,0.05,Latin America,PayPal
+ORD-10211,2025-08-30,CUST-1231,Travel Backpack,accessories ,1.0,76.86,0.15,North America,UPI / Digital Wallet
+ORD-10212,2025-04-04,CUST-1081,Running Shoes,Apparel,3.0,92.27,0.05,Asia Pacific,Credit Card
+ORD-10213,2025-11-12,CUST-1343,Cotton Hoodie,Apparel,1.0,56.41,0.0,North America,Credit Card
+ORD-10214,2025-10-15,CUST-1281,Smart Fitness Watch,Electronics,1.0,198.42,0.1,North America,Debit Card
+ORD-10215,2025-10-23,CUST-1356,Yoga Mat Pro,Sports & Outdoors,2.0,44.94,0.15,Asia Pacific,Credit Card
+ORD-10216,2025-03-05,CUST-1104,Stainless Steel Coffee Maker,Kitchen,2.0,115.07,0.0,Asia Pacific,Credit Card
+ORD-10217,2025-03-01,CUST-1362,Stainless Steel Coffee Maker,Kitchen,1.0,123.3,0.2,Asia Pacific,UPI / Digital Wallet
+ORD-10218,2025-12-14,CUST-1444,Cotton Hoodie,Apparel,1.0,56.92,0.0,North America,PayPal
+ORD-10219,2025-06-21,CUST-1099,Travel Backpack,Accessories,1.0,73.34,0.0,North America,Credit Card
+ORD-10220,2025-05-15,CUST-1412,Insulated Water Bottle,Sports & Outdoors,2.0,28.44,0.0,Europe,UPI / Digital Wallet
+ORD-10221,2025-07-26,CUST-1271,Standing Desk Mat,Home & Office,1.0,49.98,0.0,North America,UPI / Digital Wallet
+ORD-10222,2025-09-28,CUST-1154,LED Desk Lamp,Home & Office,1.0,41.22,0.05,Asia Pacific,PayPal
+ORD-10223,2025-12-21,CUST-1252,Ergonomic Office Chair,Home & Office,2.0,268.64,0.05,North America,Credit Card
+ORD-10224,2025-05-09,CUST-1255,Ergonomic Office Chair,Home & Office,2.0,253.13,0.0,Europe,Credit Card
+ORD-10225,2025-12-13,CUST-1370,Ergonomic Office Chair,Home & Office,3.0,265.54,0.05,North America,Credit Card
+ORD-10226,2025-01-12,CUST-1107,Wireless Noise-Canceling Headphones,Electronics,1.0,146.96,0.0,Asia Pacific,Credit Card
+ORD-10227,2025-08-20,CUST-1175,Wireless Noise-Canceling Headphones,Electronics,3.0,146.43,0.0,North America,Credit Card
+ORD-10228,2025-09-17,CUST-1303,Yoga Mat Pro,Sports & Outdoors,1.0,43.41,0.0,North America,Credit Card
+ORD-10229,2025-02-21,CUST-1395,LED Desk Lamp,Home & Office,1.0,39.16,0.15, ASIA PACIFIC,PayPal
+ORD-10230,2025-03-09,CUST-1049,Cotton Hoodie,Apparel,1.0,54.38,0.0,North America,Credit Card
+ORD-10231,2025-06-29,CUST-1259,Air Fryer 5L,Kitchen,2.0,113.32,0.0,North America,Debit Card
+ORD-10232,2025-12-23,CUST-1028,Wireless Noise-Canceling Headphones,electronics ,1.0,146.04,0.05,North America,Credit Card
+ORD-10233,2025-09-04,CUST-1332,Smart Fitness Watch,Electronics,1.0,197.56,0.05,North America,Credit Card
+ORD-10234,2025-12-15,CUST-1107,Smart Fitness Watch,Electronics,4.0,193.47,0.05,North America,Credit Card
+ORD-10235,11/12/2025,CUST-1270,Travel Backpack,Accessories,1.0,72.27,0.1,Europe,Credit Card
+ORD-10236,2025-07-18,CUST-1190,4K USB-C Monitor,Electronics,1.0,354.15,0.0,Asia Pacific,Credit Card
+ORD-10237,2025-11-06,CUST-1258,Standing Desk Mat,Home & Office,1.0,49.26,0.0,North America,PayPal
+ORD-10238,2025-01-09,CUST-1260,Cotton Hoodie,Apparel,2.0,56.55,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-10239,2025-02-22,CUST-1339,Travel Backpack,Accessories,3.0,74.84,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10240,11/18/2025,CUST-1325,4K USB-C Monitor,Electronics,2.0,357.36,0.05,Asia Pacific,Credit Card
+ORD-10241,2025-11-09,CUST-1369,Wireless Noise-Canceling Headphones,Electronics,4.0,155.22,0.0,Asia Pacific,Debit Card
+ORD-10242,2025-04-17,CUST-1328,Smart Fitness Watch,Electronics,3.0,196.07,0.05,Europe,Credit Card
+ORD-10243,2025-08-11,CUST-1438,Wireless Noise-Canceling Headphones,Electronics,2.0,146.26,0.1,Europe,Credit Card
+ORD-10244,2025-09-07,CUST-1092,Smart Fitness Watch,Electronics,3.0,206.01,0.05,North America,PayPal
+ORD-10245,2025-11-29,CUST-1113,Stainless Steel Coffee Maker,Kitchen,1.0,118.53,0.0,North America,PayPal
+ORD-10246,2025-09-06,CUST-1127,Cotton Hoodie,Apparel,2.0,56.88,0.05,North America,Credit Card
+ORD-10247,2025-06-27,CUST-1125,Stainless Steel Coffee Maker,Kitchen,1.0,116.61,0.2,North America,Credit Card
+ORD-10248,2025-06-13,CUST-1100,Air Fryer 5L,Kitchen,1.0,111.14,0.1,Europe,Credit Card
+ORD-10249,2025-07-02,CUST-1298,Smart Fitness Watch,Electronics,4.0,204.67,0.2,Europe,Debit Card
+ORD-10250,2025-09-24,CUST-1047,Yoga Mat Pro,Sports & Outdoors,1.0,43.51,0.1,North America,Debit Card
+ORD-10251,2025-11-29,CUST-1432,Air Fryer 5L,Kitchen,3.0,113.75,0.2,North America,PayPal
+ORD-10252,2025-07-13,CUST-1007,Running Shoes,Apparel,4.0,93.67,0.0,North America,PayPal
+ORD-10253,2025-04-24,CUST-1100,Cotton Hoodie,Apparel,1.0,55.66,0.0,Europe,PayPal
+ORD-10254,2025-04-19,CUST-1123,Mechanical Keyboard,Electronics,2.0,88.16,0.0,North America,Credit Card
+ORD-10255,2025-10-26,CUST-1093,Wireless Noise-Canceling Headphones,Electronics,1.0,151.54,0.0,North America,PayPal
+ORD-10256,2025-11-15,CUST-1395,4K USB-C Monitor,Electronics,4.0,336.76,0.1, EUROPE,Credit Card
+ORD-10257,2025-02-20,CUST-1254,LED Desk Lamp,Home & Office,1.0,40.58,0.0,Europe,Credit Card
+ORD-10258,2025-02-01,,Cotton Hoodie,Apparel,3.0,55.98,0.1,Europe,PayPal
+ORD-10259,2025-09-03,CUST-1014,Ergonomic Office Chair,Home & Office,1.0,261.58,0.0,North America,UPI / Digital Wallet
+ORD-10260,03/11/2025,CUST-1129,Yoga Mat Pro,Sports & Outdoors,1.0,44.78,0.05,North America,Credit Card
+ORD-10261,2025-11-17,CUST-1131,Stainless Steel Coffee Maker,Kitchen,2.0,120.74,0.0,Asia Pacific,Credit Card
+ORD-10262,2025-05-19,CUST-1400,Smart Fitness Watch,Electronics,2.0,203.71,0.1,Europe,UPI / Digital Wallet
+ORD-10263,2025-03-10,CUST-1229,Mechanical Keyboard,Electronics,2.0,87.91,0.0,North America,Credit Card
+ORD-10264,2025-12-12,CUST-1171,Air Fryer 5L,Kitchen,1.0,109.44,0.0,Europe,Credit Card
+ORD-10265,2025-03-20,CUST-1362,Air Fryer 5L,Kitchen,2.0,111.54,0.0,Europe,Credit Card
+ORD-10266,2025-05-09,CUST-1003,LED Desk Lamp,Home & Office,1.0,40.37,0.2,North America,PayPal
+ORD-10267,2025-03-15,CUST-1116,4K USB-C Monitor,Electronics,1.0,338.39,0.0,North America,Credit Card
+ORD-10268,2025-02-25,CUST-1065,Insulated Water Bottle,Sports & Outdoors,5.0,27.82,0.0,North America,UPI / Digital Wallet
+ORD-10269,2025-01-10,CUST-1009,Smart Fitness Watch,Electronics,2.0,207.58,0.15,Asia Pacific,Credit Card
+ORD-10270,2025-01-26,CUST-1190,Cotton Hoodie,Apparel,1.0,53.43,0.2,Asia Pacific,UPI / Digital Wallet
+ORD-10271,2025-03-24,CUST-1115,Smart Fitness Watch,Electronics,2.0,201.91,0.05,Europe,UPI / Digital Wallet
+ORD-10272,2025-01-25,CUST-1193,Wireless Noise-Canceling Headphones,Electronics,1.0,153.71,0.0,North America,Credit Card
+ORD-10273,2025-09-02,CUST-1065,Standing Desk Mat,Home & Office,2.0,50.74,0.05,North America,PayPal
+ORD-10274,2025-10-04,CUST-1014,Standing Desk Mat,Home & Office,3.0,50.95,0.05,Asia Pacific,PayPal
+ORD-10275,2025-06-20,CUST-1214,Standing Desk Mat,Home & Office,1.0,49.68,0.0,North America,PayPal
+ORD-10276,2025-05-22,CUST-1079,LED Desk Lamp,Home & Office,2.0,41.34,0.0,North America,Debit Card
+ORD-10277,2025-08-02,CUST-1156,Travel Backpack,Accessories,1.0,72.82,0.05,Europe,Debit Card
+ORD-10278,2025-12-01,CUST-1316,Standing Desk Mat,Home & Office,3.0,49.49,0.05,Europe,PayPal
+ORD-10279,2025-11-24,CUST-1017,LED Desk Lamp,Home & Office,1.0,38.69,0.0,Europe,PayPal
+ORD-10280,2025-01-21,CUST-1374,LED Desk Lamp,Home & Office,1.0,41.21,0.0,North America,PayPal
+ORD-10281,2025-03-27,CUST-1080,Wireless Noise-Canceling Headphones,Electronics,1.0,149.1,0.0,Asia Pacific,Credit Card
+ORD-10282,2025-04-19,CUST-1021,Stainless Steel Coffee Maker,Kitchen,4.0,123.66,0.2,Asia Pacific,Credit Card
+ORD-10283,2025-04-24,CUST-1267,4K USB-C Monitor,Electronics,4.0,338.66,0.0,North America,Credit Card
+ORD-10284,2025-08-26,CUST-1191,Air Fryer 5L,Kitchen,2.0,106.98,0.0,North America,Credit Card
+ORD-10285,2025-06-28,CUST-1224,Wireless Noise-Canceling Headphones,Electronics,1.0,150.25,0.0,Latin America,Credit Card
+ORD-10286,2025-01-24,CUST-1294,Travel Backpack,Accessories,1.0,74.95,0.0,North America,Credit Card
+ORD-10287,2025-06-12,CUST-1063,LED Desk Lamp,Home & Office,2.0,39.14,0.0,Europe,PayPal
+ORD-10288,2025-08-09,CUST-1029,Cotton Hoodie,Apparel,1.0,57.18,0.0,North America,Credit Card
+ORD-10289,2025-02-18,CUST-1445,LED Desk Lamp,Home & Office,5.0,39.15,0.0,North America,Credit Card
+ORD-10290,2025-11-20,CUST-1060,Wireless Noise-Canceling Headphones,Electronics,1.0,152.58,0.0,Europe,Credit Card
+ORD-10291,2025-01-25,CUST-1081,Running Shoes,Apparel,,92.6,0.15,North America,PayPal
+ORD-10292,2025-12-13,CUST-1129,Air Fryer 5L,Kitchen,1.0,107.11,0.0,North America,PayPal
+ORD-10293,2025-02-17,CUST-1119,Yoga Mat Pro,Sports & Outdoors,4.0,44.1,0.0,Europe,PayPal
+ORD-10294,2025-11-22,CUST-1441,LED Desk Lamp,Home & Office,1.0,39.4,0.0,Asia Pacific,Credit Card
+ORD-10295,2025-12-08,CUST-1087,Air Fryer 5L,Kitchen,3.0,111.42,0.1,Latin America,PayPal
+ORD-10296,2025-12-27,CUST-1347,Running Shoes,Apparel,1.0,95.35,0.15,Europe,Credit Card
+ORD-10297,2025-11-11,CUST-1288,Air Fryer 5L,Kitchen,1.0,108.92,0.0,North America,Debit Card
+ORD-10298,2025-11-05,CUST-1302,Mechanical Keyboard,Electronics,3.0,89.36,0.0,Asia Pacific,Credit Card
+ORD-10299,2025-09-20,CUST-1416,Air Fryer 5L,Kitchen,1.0,111.9,0.0,North America,Credit Card
+ORD-10300,2025-11-05,CUST-1294,Air Fryer 5L,Kitchen,4.0,113.07,0.1,Europe,Credit Card
+ORD-10301,2025-03-06,CUST-1372,Travel Backpack,Accessories,1.0,77.79,0.2,North America,Debit Card
+ORD-10302,08/13/2025,CUST-1061,Ergonomic Office Chair,Home & Office,2.0,254.47,0.0,Europe,Credit Card
+ORD-10303,2025-08-05,CUST-1355,LED Desk Lamp,Home & Office,2.0,40.46,0.15,North America,Credit Card
+ORD-10304,2025-11-26,CUST-1197,Yoga Mat Pro,Sports & Outdoors,1.0,45.27,0.0,North America,Credit Card
+ORD-10305,2025-07-16,CUST-1292,Standing Desk Mat,Home & Office,1.0,50.41,0.05,North America,Credit Card
+ORD-10306,2025-06-17,CUST-1011,Insulated Water Bottle,Sports & Outdoors,1.0,27.04,0.05,Latin America,PayPal
+ORD-10307,2025-09-19,CUST-1278,LED Desk Lamp,Home & Office,1.0,38.99,0.0,Asia Pacific,Debit Card
+ORD-10308,2025-05-02,CUST-1151,4K USB-C Monitor,Electronics,1.0,360.31,0.0,Europe,PayPal
+ORD-10309,2025-03-08,CUST-1309,Insulated Water Bottle,Sports & Outdoors,1.0,28.91,0.1,Europe,Credit Card
+ORD-10310,2025-07-22,CUST-1220,Smart Fitness Watch,Electronics,1.0,197.14,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10311,2025-06-29,CUST-1233,Smart Fitness Watch,Electronics,3.0,,0.1,Europe,Debit Card
+ORD-10312,2025-04-17,CUST-1316,Air Fryer 5L,Kitchen,2.0,112.61,0.15,North America,PayPal
+ORD-10313,2025-06-10,CUST-1428,Insulated Water Bottle,Sports & Outdoors,3.0,28.04,0.0,Latin America,Credit Card
+ORD-10314,2025-06-10,CUST-1351,Cotton Hoodie,Apparel,1.0,54.68,0.1,Latin America,Debit Card
+ORD-10315,2025-05-26,CUST-1282,Mechanical Keyboard,Electronics,1.0,92.05,0.05,North America,PayPal
+ORD-10316,2025-06-15,CUST-1358,Smart Fitness Watch,Electronics,2.0,198.12,0.1,North America,PayPal
+ORD-10317,10/05/2025,CUST-1016,Travel Backpack,Accessories,1.0,74.6,0.0,North America,PayPal
+ORD-10318,2025-05-13,CUST-1212,Smart Fitness Watch,electronics ,1.0,201.28,0.0,Europe,Credit Card
+ORD-10319,2025-12-19,CUST-1213,Smart Fitness Watch,Electronics,1.0,195.31,0.15,North America,Credit Card
+ORD-10320,2025-12-11,CUST-1074,Mechanical Keyboard,Electronics,1.0,87.7,0.0,Asia Pacific,Credit Card
+ORD-10321,2025-07-23,CUST-1287,Standing Desk Mat,Home & Office,1.0,51.33,0.0,Europe,Credit Card
+ORD-10322,2025-05-26,CUST-1058,Running Shoes,Apparel,2.0,95.85,0.2,North America,Debit Card
+ORD-10323,2025-08-13,CUST-1250,Yoga Mat Pro,Sports & Outdoors,5.0,43.66,0.1,Asia Pacific,Debit Card
+ORD-10324,2025-11-24,CUST-1293,Insulated Water Bottle,Sports & Outdoors,2.0,27.18,0.05,Latin America,Debit Card
+ORD-10325,2025-09-24,CUST-1047,Smart Fitness Watch,Electronics,1.0,200.83,0.05,North America,Debit Card
+ORD-10326,2025-11-12,CUST-1044,Ergonomic Office Chair,Home & Office,3.0,252.27,0.0,Europe,Credit Card
+ORD-10327,2025-08-12,CUST-1398,LED Desk Lamp,Home & Office,1.0,40.36,0.0,Asia Pacific,Credit Card
+ORD-10328,2025-09-17,CUST-1242,Smart Fitness Watch,Electronics,2.0,195.23,0.1,North America,Credit Card
+ORD-10329,2025-05-10,CUST-1202,Mechanical Keyboard,Electronics,-1.0,89.98,0.0,Europe,Credit Card
+ORD-10330,2025-10-22,CUST-1115,Mechanical Keyboard,Electronics,1.0,87.22,0.1,North America,UPI / Digital Wallet
+ORD-10331,2025-04-05,CUST-1308,Smart Fitness Watch,Electronics,1.0,205.95,0.0,North America,Credit Card
+ORD-10332,2025-10-08,CUST-1335,Stainless Steel Coffee Maker,Kitchen,2.0,114.55,0.0,Europe,Credit Card
+ORD-10333,2025-11-27,CUST-1439,Insulated Water Bottle,Sports & Outdoors,2.0,27.74,0.1,North America,Credit Card
+ORD-10334,2025-03-05,CUST-1441,Wireless Noise-Canceling Headphones,Electronics,3.0,149.71,0.05,Europe,Debit Card
+ORD-10335,2025-09-10,CUST-1372,Standing Desk Mat,Home & Office,1.0,47.6,0.1,North America,Debit Card
+ORD-10336,2025-02-15,CUST-1069,Yoga Mat Pro,Sports & Outdoors,1.0,45.11,0.1,North America,Credit Card
+ORD-10337,2025-10-19,CUST-1084,Insulated Water Bottle,Sports & Outdoors,3.0,29.02,0.0,North America,Credit Card
+ORD-10338,2025-02-10,CUST-1230,Yoga Mat Pro,Sports & Outdoors,1.0,45.67,0.2,Asia Pacific,Credit Card
+ORD-10339,2025-12-16,CUST-1367,LED Desk Lamp,Home & Office,1.0,40.81,0.0,Asia Pacific,Debit Card
+ORD-10340,2025-03-08,CUST-1042,Running Shoes,Apparel,5.0,91.52,0.05,Asia Pacific,Debit Card
+ORD-10341,2025-12-21,CUST-1096,4K USB-C Monitor,Electronics,1.0,335.25,0.15,North America,PayPal
+ORD-10342,2025-11-11,CUST-1420,Ergonomic Office Chair,Home & Office,1.0,267.49,0.05,North America,UPI / Digital Wallet
+ORD-10343,2025-09-03,,Smart Fitness Watch,Electronics,1.0,193.03,0.2,Europe,Credit Card
+ORD-10344,2025-11-06,CUST-1093,LED Desk Lamp,Home & Office,1.0,40.28,0.05,Asia Pacific,Credit Card
+ORD-10345,2025-11-09,CUST-1200,Ergonomic Office Chair,Home & Office,1.0,269.3,0.1,Europe,PayPal
+ORD-10346,2025-12-18,CUST-1081,4K USB-C Monitor,Electronics,1.0,361.28,0.0,North America,PayPal
+ORD-10347,2025-04-26,CUST-1155,Insulated Water Bottle,Sports & Outdoors,2.0,28.72,0.05,Asia Pacific,Credit Card
+ORD-10348,2025-09-02,CUST-1010,Mechanical Keyboard,Electronics,1.0,88.76,0.05,Latin America,Debit Card
+ORD-10349,2025-02-15,CUST-1384,Mechanical Keyboard,Electronics,3.0,87.36,0.05,Europe,Credit Card
+ORD-10350,2025-09-11,CUST-1104,Smart Fitness Watch,Electronics,2.0,193.62,0.0,Asia Pacific,Debit Card
+ORD-10351,2025-03-22,CUST-1414,LED Desk Lamp,Home & Office,4.0,38.62,0.0,Europe,Debit Card
+ORD-10352,2025-08-24,,Mechanical Keyboard,Electronics,1.0,86.81,0.0,Europe,Debit Card
+ORD-10353,2025-08-26,CUST-1058,Ergonomic Office Chair,Home & Office,2.0,264.51,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10354,2025-07-18,CUST-1449,4K USB-C Monitor,Electronics,3.0,353.35,0.05,Asia Pacific,Credit Card
+ORD-10355,2025-08-08,CUST-1031,Yoga Mat Pro,Sports & Outdoors,1.0,44.33,0.15,Europe,UPI / Digital Wallet
+ORD-10356,2025-11-01,CUST-1418,Cotton Hoodie,Apparel,1.0,57.11,0.1,North America,PayPal
+ORD-10357,2025-11-10,CUST-1297,Standing Desk Mat,Home & Office,2.0,48.1,0.0,Europe,PayPal
+ORD-10358,2025-07-28,CUST-1038,Air Fryer 5L,Kitchen,1.0,110.79,0.0,North America,PayPal
+ORD-10359,2025-09-05,CUST-1075,Running Shoes,Apparel,1.0,91.4,0.1,North America,UPI / Digital Wallet
+ORD-10360,2025-12-15,CUST-1048,Travel Backpack,Accessories,1.0,77.48,0.0,North America,Credit Card
+ORD-10361,2025-02-28,CUST-1379,Air Fryer 5L,Kitchen,1.0,,0.0,Asia Pacific,PayPal
+ORD-10362,2025-02-26,CUST-1246,Running Shoes,Apparel,2.0,92.57,0.05,Europe,Credit Card
+ORD-10363,2025-02-11,CUST-1198,Cotton Hoodie,Apparel,2.0,56.09,0.0,Asia Pacific,Debit Card
+ORD-10364,2025-09-26,CUST-1248,Yoga Mat Pro,Sports & Outdoors,1.0,44.55,0.0,Europe,PayPal
+ORD-10365,2025-06-29,CUST-1413,LED Desk Lamp,Home & Office,3.0,40.77,0.0,North America,Credit Card
+ORD-10366,2025-11-03,CUST-1422,Wireless Noise-Canceling Headphones,Electronics,1.0,144.02,0.0,Asia Pacific,PayPal
+ORD-10367,2025-10-01,CUST-1007,Wireless Noise-Canceling Headphones,Electronics,1.0,146.73,0.0,North America,PayPal
+ORD-10368,2025-05-28,CUST-1064,LED Desk Lamp,Home & Office,2.0,38.49,0.0,North America,Credit Card
+ORD-10369,2025-12-07,CUST-1107,Standing Desk Mat,Home & Office,1.0,49.8,0.15,Asia Pacific,Credit Card
+ORD-10370,2025-10-31,CUST-1156,Ergonomic Office Chair,Home & Office,2.0,249.49,0.1,North America,Credit Card
+ORD-10371,05/03/2025,CUST-1136,Stainless Steel Coffee Maker,kitchen ,1.0,118.6,0.15,Latin America,Credit Card
+ORD-10372,2025-06-09,,Stainless Steel Coffee Maker,Kitchen,1.0,123.51,0.05,Europe,Credit Card
+ORD-10373,2025-05-20,CUST-1379,Running Shoes,Apparel,2.0,92.33,0.1,Europe,Credit Card
+ORD-10374,2025-03-16,CUST-1294,Wireless Noise-Canceling Headphones,Electronics,2.0,147.92,0.0,Asia Pacific,Credit Card
+ORD-10375,03/12/2025,CUST-1187,4K USB-C Monitor,Electronics,4.0,353.43,0.0,North America,Credit Card
+ORD-10376,2025-12-16,CUST-1009,Yoga Mat Pro,Sports & Outdoors,5.0,43.35,0.0,Latin America,Credit Card
+ORD-10377,2025-07-07,CUST-1291,Running Shoes,Apparel,1.0,97.5,0.1,Europe,Credit Card
+ORD-10378,2025-06-16,CUST-1320,Travel Backpack,Accessories,5.0,77.18,0.05,Europe,Debit Card
+ORD-10379,2025-10-20,CUST-1109,Running Shoes,Apparel,1.0,95.26,0.1,North America,Credit Card
+ORD-10380,2025-08-19,CUST-1003,Running Shoes,Apparel,1.0,93.92,0.15,Latin America,Credit Card
+ORD-10381,2025-12-16,CUST-1122,Mechanical Keyboard,Electronics,1.0,86.05,0.05,Asia Pacific,Debit Card
+ORD-10382,2025-11-05,CUST-1207,Ergonomic Office Chair,Home & Office,1.0,257.17,0.05, EUROPE,Credit Card
+ORD-10383,2025-07-23,CUST-1179,4K USB-C Monitor,Electronics,1.0,349.44,0.1,North America,PayPal
+ORD-10384,2025-06-13,CUST-1291,Air Fryer 5L,Kitchen,3.0,108.22,0.0,North America,Credit Card
+ORD-10385,2025-12-28,CUST-1194,Cotton Hoodie,Apparel,2.0,56.2,0.0,North America,Credit Card
+ORD-10386,2025-10-16,CUST-1435,Mechanical Keyboard,Electronics,3.0,87.6,0.1,Europe,Debit Card
+ORD-10387,2025-12-20,CUST-1306,Stainless Steel Coffee Maker,Kitchen,2.0,118.82,0.1,North America,PayPal
+ORD-10388,2025-02-27,CUST-1316,Mechanical Keyboard,Electronics,1.0,88.54,0.0,Europe,Debit Card
+ORD-10389,2025-11-24,CUST-1064,Smart Fitness Watch,electronics ,1.0,197.68,0.0,Latin America,PayPal
+ORD-10390,2025-09-19,CUST-1208,Smart Fitness Watch,Electronics,1.0,193.12,0.2,North America,Debit Card
+ORD-10391,2025-03-01,,Wireless Noise-Canceling Headphones,Electronics,2.0,152.94,0.0,Europe,Credit Card
+ORD-10392,2025-09-01,CUST-1291,Cotton Hoodie,Apparel,2.0,53.87,0.1,North America,PayPal
+ORD-10393,2025-10-05,CUST-1445,Ergonomic Office Chair,Home & Office,1.0,264.28,0.1,North America,PayPal
+ORD-10394,2025-01-06,CUST-1039,Running Shoes,Apparel,1.0,92.44,0.05,Europe,Credit Card
+ORD-10395,2025-07-13,CUST-1394,Insulated Water Bottle,Sports & Outdoors,1.0,27.06,0.15,North America,Debit Card
+ORD-10396,2025-11-17,CUST-1425,Smart Fitness Watch,Electronics,1.0,207.69,0.0,Europe,Debit Card
+ORD-10397,2025-05-13,CUST-1382,Smart Fitness Watch,Electronics,2.0,202.29,0.1,Europe,UPI / Digital Wallet
+ORD-10398,2025-07-15,CUST-1016,Yoga Mat Pro,Sports & Outdoors,3.0,43.96,0.0,Europe,Debit Card
+ORD-10399,2025-07-08,CUST-1092,4K USB-C Monitor,Electronics,5.0,346.13,0.0,North America,Credit Card
+ORD-10400,2025-05-16,CUST-1165,Cotton Hoodie,Apparel,2.0,54.22,0.15,Latin America,PayPal
+ORD-10401,2025-12-12,CUST-1315,Smart Fitness Watch,Electronics,3.0,205.82,0.0,North America,UPI / Digital Wallet
+ORD-10402,2025-11-05,CUST-1248,Air Fryer 5L,Kitchen,1.0,106.79,0.1,Europe,Credit Card
+ORD-10403,2025-02-23,CUST-1129,Yoga Mat Pro,Sports & Outdoors,1.0,46.58,0.0,Europe,Credit Card
+ORD-10404,2025-12-31,CUST-1125,4K USB-C Monitor,Electronics,2.0,344.28,0.15,North America,PayPal
+ORD-10405,2025-12-02,CUST-1382,Mechanical Keyboard,Electronics,1.0,88.25,0.0,North America,Credit Card
+ORD-10406,05/08/2025,CUST-1030,Travel Backpack,Accessories,1.0,73.05,0.05,North America,Credit Card
+ORD-10407,2025-11-21,CUST-1310,4K USB-C Monitor,Electronics,1.0,336.13,0.0,North America,Credit Card
+ORD-10408,2025-02-21,CUST-1338,LED Desk Lamp,Home & Office,1.0,39.87,0.2,Latin America,Credit Card
+ORD-10409,2025-12-31,CUST-1140,LED Desk Lamp,Home & Office,3.0,39.72,0.1,North America,Credit Card
+ORD-10410,2025-09-28,CUST-1203,4K USB-C Monitor,Electronics,3.0,354.2,0.15,North America,PayPal
+ORD-10411,2025-09-23,CUST-1070,Yoga Mat Pro,Sports & Outdoors,3.0,44.67,0.05, NORTH AMERICA,PayPal
+ORD-10412,2025-02-13,CUST-1308,Yoga Mat Pro,Sports & Outdoors,3.0,44.3,0.0,Asia Pacific,Credit Card
+ORD-10413,2025-12-06,CUST-1071,Ergonomic Office Chair,Home & Office,1.0,250.95,0.0,Europe,Credit Card
+ORD-10414,2025-01-14,CUST-1422,Running Shoes,Apparel,1.0,96.98,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10415,2025-04-21,CUST-1021,4K USB-C Monitor,Electronics,2.0,347.69,0.2,North America,Credit Card
+ORD-10416,2025-03-10,CUST-1191,Wireless Noise-Canceling Headphones,Electronics,3.0,154.24,0.1,Europe,Credit Card
+ORD-10417,2025-11-04,CUST-1327,Stainless Steel Coffee Maker,Kitchen,1.0,119.24,0.1,North America,Credit Card
+ORD-10418,2025-04-03,CUST-1395,Travel Backpack,Accessories,2.0,72.79,0.2,Europe,Credit Card
+ORD-10419,2025-12-10,CUST-1168,Wireless Noise-Canceling Headphones,Electronics,1.0,148.15,0.0, EUROPE,Credit Card
+ORD-10420,2025-09-25,CUST-1198,Smart Fitness Watch,Electronics,2.0,195.09,0.0,Europe,UPI / Digital Wallet
+ORD-10421,2025-01-17,CUST-1255,Standing Desk Mat,Home & Office,1.0,49.29,0.05,Europe,Credit Card
+ORD-10422,2025-01-03,CUST-1345,Yoga Mat Pro,Sports & Outdoors,1.0,46.1,0.0, EUROPE,Credit Card
+ORD-10423,2025-01-25,CUST-1152,Wireless Noise-Canceling Headphones,Electronics,1.0,154.98,0.05,North America,Credit Card
+ORD-10424,2025-09-07,CUST-1340,Ergonomic Office Chair,Home & Office,1.0,249.67,0.0,Latin America,Debit Card
+ORD-10425,2025-11-11,CUST-1307,Insulated Water Bottle,Sports & Outdoors,1.0,28.63,0.05,North America,Credit Card
+ORD-10426,2025-04-20,CUST-1262,Ergonomic Office Chair,Home & Office,1.0,266.64,0.0,North America,Credit Card
+ORD-10427,2025-11-24,CUST-1278,Smart Fitness Watch,Electronics,1.0,199.71,0.0,Europe,Credit Card
+ORD-10428,2025-01-27,CUST-1182,Smart Fitness Watch,Electronics,4.0,206.9,0.05,North America,UPI / Digital Wallet
+ORD-10429,2025-11-11,CUST-1030,LED Desk Lamp,Home & Office,1.0,39.79,0.05,Latin America,PayPal
+ORD-10430,2025-12-14,,LED Desk Lamp,Home & Office,1.0,40.45,0.1,Europe,Credit Card
+ORD-10431,2025-11-03,CUST-1319,Running Shoes,Apparel,1.0,91.77,0.0,Europe,Credit Card
+ORD-10432,2025-10-10,CUST-1248,Air Fryer 5L,Kitchen,1.0,114.37,0.0,North America,PayPal
+ORD-10433,2025-11-21,CUST-1139,Insulated Water Bottle,Sports & Outdoors,3.0,27.59,0.05,Latin America,Debit Card
+ORD-10434,2025-01-19,CUST-1367,Travel Backpack,Accessories,2.0,73.64,0.0, EUROPE,PayPal
+ORD-10435,2025-04-05,CUST-1008,LED Desk Lamp,Home & Office,4.0,39.92,0.0,North America,Credit Card
+ORD-10436,2025-03-02,CUST-1195,Ergonomic Office Chair,Home & Office,3.0,258.23,0.1,Europe,Credit Card
+ORD-10437,2025-08-02,CUST-1021,Cotton Hoodie,Apparel,3.0,54.72,0.1,North America,PayPal
+ORD-10438,2025-10-25,CUST-1175,4K USB-C Monitor,Electronics,2.0,346.99,0.05,Europe,PayPal
+ORD-10439,2025-09-16,CUST-1423,Insulated Water Bottle,Sports & Outdoors,0.0,28.12,0.0,Europe,PayPal
+ORD-10440,2025-11-24,CUST-1441,Insulated Water Bottle,Sports & Outdoors,2.0,27.78,0.0,Europe,PayPal
+ORD-10441,2025-03-15,CUST-1185,Wireless Noise-Canceling Headphones,Electronics,1.0,151.11,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10442,2025-10-22,CUST-1304,LED Desk Lamp,Home & Office,1.0,38.63,0.1,Asia Pacific,Credit Card
+ORD-10443,2025-04-01,CUST-1372,Smart Fitness Watch,Electronics,1.0,198.79,0.0,North America,Debit Card
+ORD-10444,2025-05-03,CUST-1266,Smart Fitness Watch,Electronics,1.0,202.48,0.0,North America,Credit Card
+ORD-10445,10/13/2025,CUST-1062,LED Desk Lamp,Home & Office,1.0,40.97,0.1,North America,Debit Card
+ORD-10446,2025-12-27,CUST-1309,Mechanical Keyboard,Electronics,1.0,86.09,0.0,Latin America,Credit Card
+ORD-10447,2025-09-09,CUST-1283,Yoga Mat Pro,Sports & Outdoors,1.0,45.99,0.05,Asia Pacific,Credit Card
+ORD-10448,2025-01-26,CUST-1093,Cotton Hoodie,Apparel,2.0,55.6,0.0,North America,Credit Card
+ORD-10449,2025-09-11,CUST-1199,Yoga Mat Pro,Sports & Outdoors,1.0,45.07,0.0,Europe,PayPal
+ORD-10450,2025-01-20,CUST-1400,4K USB-C Monitor,Electronics,2.0,339.22,0.0,Europe,Credit Card
+ORD-10451,2025-12-03,CUST-1164,Mechanical Keyboard,Electronics,2.0,91.97,0.05,North America,Debit Card
+ORD-10452,2025-10-13,CUST-1145,4K USB-C Monitor,Electronics,1.0,342.87,0.1,North America,UPI / Digital Wallet
+ORD-10453,2025-03-23,CUST-1102,Smart Fitness Watch,Electronics,1.0,195.52,0.0,Europe,PayPal
+ORD-10454,2025-02-13,CUST-1285,Cotton Hoodie,Apparel,1.0,53.59,0.15,Asia Pacific,PayPal
+ORD-10455,2025-03-28,CUST-1130,Ergonomic Office Chair,Home & Office,3.0,251.16,0.1,Europe,Debit Card
+ORD-10456,12/27/2025,CUST-1018,4K USB-C Monitor,Electronics,2.0,361.32,0.0,North America,Credit Card
+ORD-10457,2025-07-15,CUST-1174,Running Shoes,Apparel,1.0,98.2,0.1,Asia Pacific,PayPal
+ORD-10458,2025-11-06,CUST-1257,Ergonomic Office Chair,Home & Office,1.0,258.47,0.0,North America,Credit Card
+ORD-10459,2025-09-18,CUST-1396,Wireless Noise-Canceling Headphones,Electronics,1.0,147.43,0.0,Europe,PayPal
+ORD-10460,2025-08-26,CUST-1218,Smart Fitness Watch,Electronics,2.0,194.45,0.05,Asia Pacific,Credit Card
+ORD-10461,2025-03-11,CUST-1284,Air Fryer 5L,Kitchen,1.0,113.14,0.1,Europe,Credit Card
+ORD-10462,2025-12-18,CUST-1249,Yoga Mat Pro,Sports & Outdoors,1.0,45.34,0.05,Latin America,PayPal
+ORD-10463,2025-05-15,CUST-1360,4K USB-C Monitor,Electronics,2.0,355.75,0.1,Europe,Credit Card
+ORD-10464,2025-08-29,CUST-1195,Cotton Hoodie,Apparel,1.0,53.87,0.2,North America,Credit Card
+ORD-10465,2025-10-10,CUST-1386,Running Shoes,Apparel,1.0,,0.1,North America,Credit Card
+ORD-10466,2025-09-23,CUST-1009,Running Shoes,Apparel,1.0,91.44,0.0,North America,Credit Card
+ORD-10467,2025-12-17,CUST-1143,4K USB-C Monitor,Electronics,2.0,359.41,0.05,North America,Credit Card
+ORD-10468,2025-03-12,CUST-1345,Wireless Noise-Canceling Headphones,Electronics,2.0,154.96,0.0,Europe,Credit Card
+ORD-10469,2025-08-03,CUST-1365,Running Shoes,Apparel,3.0,93.53,0.0,North America,Credit Card
+ORD-10470,2025-06-24,,Mechanical Keyboard,Electronics,1.0,85.97,0.05,North America,UPI / Digital Wallet
+ORD-10471,2025-07-21,CUST-1047,Air Fryer 5L,Kitchen,3.0,107.56,0.1,North America,PayPal
+ORD-10472,2025-02-27,CUST-1153,Insulated Water Bottle,Sports & Outdoors,1.0,28.36,0.05,North America,PayPal
+ORD-10473,2025-03-06,CUST-1098,Smart Fitness Watch,Electronics,2.0,204.37,0.0,North America,Credit Card
+ORD-10474,2025-05-06,CUST-1275,Yoga Mat Pro,Sports & Outdoors,2.0,43.94,0.1,North America,Credit Card
+ORD-10475,2025-05-17,CUST-1239,Cotton Hoodie,Apparel,2.0,54.94,0.0,North America,PayPal
+ORD-10476,2025-07-03,CUST-1241,Insulated Water Bottle,Sports & Outdoors,2.0,28.29,0.0,Latin America,Debit Card
+ORD-10477,2025-09-09,CUST-1395,LED Desk Lamp,Home & Office,2.0,40.28,0.05,Europe,Credit Card
+ORD-10478,2025-09-18,CUST-1351,Running Shoes,Apparel,1.0,95.87,0.0,Asia Pacific,Credit Card
+ORD-10479,2025-06-27,CUST-1236,Standing Desk Mat,Home & Office,1.0,50.54,0.15,North America,UPI / Digital Wallet
+ORD-10480,2025-06-26,CUST-1189,Insulated Water Bottle,Sports & Outdoors,1.0,29.12,0.0,North America,Credit Card
+ORD-10481,2025-04-11,CUST-1111,Running Shoes,Apparel,1.0,92.91,0.15,North America,UPI / Digital Wallet
+ORD-10482,2025-09-01,CUST-1247,Insulated Water Bottle,Sports & Outdoors,1.0,28.11,0.05,North America,Debit Card
+ORD-10483,2025-05-22,CUST-1124,Mechanical Keyboard,Electronics,1.0,87.07,0.05,North America,Credit Card
+ORD-10484,2025-01-17,CUST-1441,Smart Fitness Watch,Electronics,1.0,197.71,0.0,Latin America,PayPal
+ORD-10485,2025-06-29,CUST-1280,4K USB-C Monitor,Electronics,1.0,347.68,0.05,North America,Credit Card
+ORD-10486,2025-07-21,CUST-1214,Standing Desk Mat,Home & Office,1.0,48.91,0.2,North America,PayPal
+ORD-10487,2025-04-14,CUST-1068,Standing Desk Mat,Home & Office,2.0,47.72,0.0,Europe,Credit Card
+ORD-10488,2025-08-26,CUST-1337,Stainless Steel Coffee Maker,Kitchen,4.0,117.01,0.0,Asia Pacific,Credit Card
+ORD-10489,2025-08-24,CUST-1421,Ergonomic Office Chair,Home & Office,1.0,269.25,0.1,North America,Credit Card
+ORD-10490,2025-10-11,CUST-1438,Yoga Mat Pro,Sports & Outdoors,2.0,45.23,0.1,Europe,Debit Card
+ORD-10491,2025-09-22,CUST-1387,Cotton Hoodie,Apparel,1.0,54.78,0.0,Europe,Debit Card
+ORD-10492,2025-09-24,CUST-1157,4K USB-C Monitor,Electronics,1.0,352.13,0.0,Europe,Debit Card
+ORD-10493,2025-05-21,CUST-1078,Insulated Water Bottle,Sports & Outdoors,2.0,28.23,0.2,North America,UPI / Digital Wallet
+ORD-10494,2025-11-07,CUST-1252,Air Fryer 5L,Kitchen,2.0,109.39,0.0,Europe,PayPal
+ORD-10495,2025-08-18,CUST-1138,Standing Desk Mat,Home & Office,2.0,48.37,0.05,North America,Credit Card
+ORD-10496,2025-07-04,CUST-1297,Smart Fitness Watch,Electronics,3.0,199.63,0.2,North America,Credit Card
+ORD-10497,2025-09-14,CUST-1099,Yoga Mat Pro,Sports & Outdoors,3.0,44.02,0.05,North America,Credit Card
+ORD-10498,2025-06-07,CUST-1335,Travel Backpack,Accessories,3.0,73.98,0.05,Europe,Credit Card
+ORD-10499,2025-08-04,CUST-1418,Insulated Water Bottle,Sports & Outdoors,3.0,27.5,0.15,Europe,UPI / Digital Wallet
+ORD-10500,2025-10-23,CUST-1046,Cotton Hoodie,Apparel,2.0,52.82,0.0,Europe,Credit Card
+ORD-10501,2025-12-04,CUST-1029,Travel Backpack,Accessories,1.0,77.94,0.05,Europe,Credit Card
+ORD-10502,2025-12-12,CUST-1139,Ergonomic Office Chair,Home & Office,4.0,256.23,0.0,North America,PayPal
+ORD-10503,2025-08-01,CUST-1330,Air Fryer 5L,Kitchen,2.0,111.1,0.0,North America,PayPal
+ORD-10504,2025-08-07,CUST-1111,LED Desk Lamp,Home & Office,3.0,38.4,0.0,North America,Credit Card
+ORD-10505,2025-11-10,CUST-1087,Travel Backpack,Accessories,1.0,72.01,0.05,Europe,Credit Card
+ORD-10506,2025-05-20,CUST-1328,Wireless Noise-Canceling Headphones,Electronics,2.0,154.73,0.0,Asia Pacific,Credit Card
+ORD-10507,2025-11-21,CUST-1239,LED Desk Lamp,Home & Office,2.0,40.55,0.05,Europe,Credit Card
+ORD-10508,2025-07-29,CUST-1337,Running Shoes,Apparel,3.0,95.33,0.2,Europe,Credit Card
+ORD-10509,2025-02-26,CUST-1339,Mechanical Keyboard,Electronics,1.0,87.14,0.0,North America,Credit Card
+ORD-10510,2025-02-03,CUST-1335,Yoga Mat Pro,Sports & Outdoors,1.0,44.82,0.0,Latin America,Credit Card
+ORD-10511,2025-11-22,CUST-1033,Ergonomic Office Chair,Home & Office,1.0,257.94,0.2,Latin America,Credit Card
+ORD-10512,2025-01-26,CUST-1223,Travel Backpack,Accessories,1.0,75.36,0.0,North America,Credit Card
+ORD-10513,2025-05-07,CUST-1046,Running Shoes,Apparel,1.0,92.25,0.0,Europe,Credit Card
+ORD-10514,2025-05-28,CUST-1009,Mechanical Keyboard,Electronics,1.0,88.83,0.0,North America,Debit Card
+ORD-10515,2025-03-23,CUST-1412,Yoga Mat Pro,Sports & Outdoors,1.0,43.59,0.1,Europe,Credit Card
+ORD-10516,2025-05-20,CUST-1050,Mechanical Keyboard,Electronics,1.0,87.79,0.05,North America,Credit Card
+ORD-10517,2025-10-25,CUST-1138,Air Fryer 5L,Kitchen,1.0,106.5,0.1,Europe,Credit Card
+ORD-10518,2025-01-07,CUST-1018,Air Fryer 5L,Kitchen,3.0,112.2,0.05,North America,Credit Card
+ORD-10519,2025-11-18,CUST-1362,Running Shoes,apparel ,3.0,,0.05,Europe,Credit Card
+ORD-10520,2025-11-26,CUST-1375,Wireless Noise-Canceling Headphones,Electronics,2.0,144.59,0.05,North America,UPI / Digital Wallet
+ORD-10521,2025-06-12,CUST-1166,4K USB-C Monitor,Electronics,1.0,361.74,0.15,Latin America,PayPal
+ORD-10522,2025-03-15,CUST-1443,Insulated Water Bottle,Sports & Outdoors,3.0,28.17,0.1,Asia Pacific,Credit Card
+ORD-10523,2025-09-06,CUST-1340,Stainless Steel Coffee Maker,Kitchen,2.0,117.12,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10524,2025-02-28,CUST-1081,Standing Desk Mat,Home & Office,5.0,49.72,0.0,North America,Credit Card
+ORD-10525,2025-06-09,CUST-1353,Wireless Noise-Canceling Headphones,Electronics,1.0,154.34,0.05,North America,Credit Card
+ORD-10526,2025-12-21,CUST-1290,Mechanical Keyboard,Electronics,2.0,87.8,0.1,Europe,UPI / Digital Wallet
+ORD-10527,2025-12-30,CUST-1109,Running Shoes,Apparel,1.0,93.75,0.05,Europe,Debit Card
+ORD-10528,2025-11-03,CUST-1432,Wireless Noise-Canceling Headphones,Electronics,1.0,147.37,0.05,Latin America,Credit Card
+ORD-10529,2025-05-19,CUST-1083,Ergonomic Office Chair,Home & Office,1.0,255.79,0.0,North America,PayPal
+ORD-10530,2025-10-06,CUST-1343,Cotton Hoodie,Apparel,1.0,53.18,0.0,Latin America,Credit Card
+ORD-10531,2025-10-12,CUST-1148,Wireless Noise-Canceling Headphones,Electronics,2.0,145.75,0.15,North America,Credit Card
+ORD-10532,2025-06-18,CUST-1263,Insulated Water Bottle,Sports & Outdoors,2.0,28.54,0.15,Europe,Credit Card
+ORD-10533,2025-09-20,CUST-1344,4K USB-C Monitor,Electronics,1.0,354.45,0.0,North America,Debit Card
+ORD-10534,2025-01-05,CUST-1313,Running Shoes,Apparel,2.0,97.8,0.1,North America,Credit Card
+ORD-10535,2025-04-08,CUST-1020,Insulated Water Bottle,Sports & Outdoors,2.0,28.56,0.0,North America,Debit Card
+ORD-10536,2025-08-09,CUST-1239,Running Shoes,Apparel,2.0,96.15,0.0,Latin America,Debit Card
+ORD-10537,03/19/2025,CUST-1296,4K USB-C Monitor,Electronics,3.0,345.2,0.15,Europe,Credit Card
+ORD-10538,2025-03-20,CUST-1358,Stainless Steel Coffee Maker,Kitchen,3.0,122.66,0.05,North America,Credit Card
+ORD-10539,2025-11-20,CUST-1405,Yoga Mat Pro,Sports & Outdoors,4.0,44.34,0.0,Asia Pacific,Debit Card
+ORD-10540,2025-12-29,CUST-1031,4K USB-C Monitor,Electronics,1.0,354.08,0.2,North America,PayPal
+ORD-10541,2025-08-20,CUST-1292,4K USB-C Monitor,Electronics,1.0,341.16,0.1,North America,Debit Card
+ORD-10542,11/21/2025,CUST-1025,Wireless Noise-Canceling Headphones,Electronics,2.0,145.02,0.1,North America,Credit Card
+ORD-10543,2025-12-29,CUST-1350,Travel Backpack,Accessories,1.0,74.32,0.05,Latin America,PayPal
+ORD-10544,2025-03-09,CUST-1139,Insulated Water Bottle,Sports & Outdoors,5.0,27.61,0.05,Europe,Credit Card
+ORD-10545,2025-07-11,,Air Fryer 5L,Kitchen,2.0,108.97,0.0,Europe,Credit Card
+ORD-10546,2025-06-20,CUST-1072,Insulated Water Bottle,Sports & Outdoors,1.0,27.39,0.05,Asia Pacific,Credit Card
+ORD-10547,2025-02-07,CUST-1074,Stainless Steel Coffee Maker,Kitchen,3.0,116.04,0.0,Asia Pacific,Credit Card
+ORD-10548,2025-10-29,,LED Desk Lamp,Home & Office,2.0,39.52,0.05,North America,UPI / Digital Wallet
+ORD-10549,2025-07-05,CUST-1067,LED Desk Lamp,Home & Office,1.0,41.37,0.05,Asia Pacific,Credit Card
+ORD-10550,2025-07-19,CUST-1066,Air Fryer 5L,Kitchen,2.0,108.73,0.2,Asia Pacific,UPI / Digital Wallet
+ORD-10551,2025-03-13,CUST-1270,Smart Fitness Watch,Electronics,1.0,193.46,0.1,Europe,Debit Card
+ORD-10552,2025-03-27,CUST-1034,Running Shoes,Apparel,3.0,97.37,0.0,Latin America,Credit Card
+ORD-10553,2025-12-09,CUST-1058,Yoga Mat Pro,Sports & Outdoors,3.0,46.18,0.1,Latin America,Credit Card
+ORD-10554,2025-01-21,CUST-1018,Mechanical Keyboard,Electronics,1.0,91.27,0.05,Europe,Credit Card
+ORD-10555,2025-04-18,CUST-1258,Stainless Steel Coffee Maker,Kitchen,1.0,120.39,0.2,Europe,Credit Card
+ORD-10556,2025-05-11,CUST-1019,Smart Fitness Watch,Electronics,1.0,203.83,0.0,Europe,Credit Card
+ORD-10557,2025-07-27,CUST-1048,Travel Backpack,Accessories,1.0,75.1,0.1,Asia Pacific,Credit Card
+ORD-10558,2025-08-31,CUST-1354,Cotton Hoodie,Apparel,1.0,55.8,0.05,North America,UPI / Digital Wallet
+ORD-10559,2025-07-28,CUST-1094,Cotton Hoodie,apparel ,1.0,57.19,0.0,Europe,PayPal
+ORD-10560,2025-02-09,CUST-1014,Mechanical Keyboard,Electronics,1.0,92.45,0.0,North America,Credit Card
+ORD-10561,2025-04-22,CUST-1397,Smart Fitness Watch,Electronics,3.0,196.99,0.0,North America,Debit Card
+ORD-10562,2025-11-22,CUST-1160,4K USB-C Monitor,Electronics,2.0,361.96,0.0,North America,Debit Card
+ORD-10563,2025-09-19,CUST-1113,Wireless Noise-Canceling Headphones,Electronics,1.0,150.07,0.0,North America,Credit Card
+ORD-10564,2025-09-23,CUST-1014,Smart Fitness Watch,Electronics,1.0,198.39,0.05,Asia Pacific,Credit Card
+ORD-10565,2025-09-30,CUST-1076,Wireless Noise-Canceling Headphones,Electronics,2.0,149.61,0.05,North America,PayPal
+ORD-10566,2025-10-31,CUST-1217,Travel Backpack,Accessories,1.0,72.86,0.0,Latin America,Credit Card
+ORD-10567,2025-01-28,CUST-1087,Wireless Noise-Canceling Headphones,Electronics,2.0,152.07,0.0,North America,Credit Card
+ORD-10568,2025-06-10,CUST-1060,Smart Fitness Watch,Electronics,1.0,204.96,0.15,North America,Credit Card
+ORD-10569,2025-08-14,CUST-1429,Running Shoes,Apparel,1.0,97.58,0.15,Europe,Credit Card
+ORD-10570,05/30/2025,CUST-1334,Stainless Steel Coffee Maker,Kitchen,2.0,123.4,0.0,Europe,Credit Card
+ORD-10571,2025-11-23,CUST-1001,Yoga Mat Pro,Sports & Outdoors,1.0,44.24,0.05,Europe,PayPal
+ORD-10572,2025-07-24,CUST-1400,Air Fryer 5L,Kitchen,5.0,106.16,0.05,Europe,Credit Card
+ORD-10573,2025-11-02,CUST-1130,Running Shoes,Apparel,1.0,93.5,0.0,Europe,Debit Card
+ORD-10574,2025-11-25,CUST-1117,Air Fryer 5L,Kitchen,1.0,106.48,0.1,North America,UPI / Digital Wallet
+ORD-10575,2025-08-02,CUST-1164,Standing Desk Mat,Home & Office,1.0,48.14,0.2, NORTH AMERICA,PayPal
+ORD-10576,2025-12-09,CUST-1308,Insulated Water Bottle,Sports & Outdoors,1.0,28.81,0.15,North America,Credit Card
+ORD-10577,2025-09-01,CUST-1226,LED Desk Lamp,Home & Office,1.0,41.11,0.0,Latin America,PayPal
+ORD-10578,2025-11-24,CUST-1428,Mechanical Keyboard,Electronics,2.0,91.05,0.1,North America,Credit Card
+ORD-10579,2025-05-31,CUST-1322,LED Desk Lamp,Home & Office,4.0,40.35,0.05,North America,PayPal
+ORD-10580,2025-07-30,CUST-1410,Smart Fitness Watch,Electronics,,202.13,0.1,Europe,Credit Card
+ORD-10581,2025-08-11,CUST-1256,Yoga Mat Pro,Sports & Outdoors,3.0,45.11,0.0,Europe,Credit Card
+ORD-10582,2025-02-20,CUST-1194,4K USB-C Monitor,Electronics,1.0,,0.15,Latin America,PayPal
+ORD-10583,2025-06-22,CUST-1250,Smart Fitness Watch,Electronics,2.0,203.36,0.0,Asia Pacific,Credit Card
+ORD-10584,2025-12-11,CUST-1068,4K USB-C Monitor,Electronics,1.0,358.37,0.1,Europe,Credit Card
+ORD-10585,2025-09-16,CUST-1198,Running Shoes,Apparel,2.0,96.08,0.0,Europe,Credit Card
+ORD-10586,2025-03-25,CUST-1278,Mechanical Keyboard,Electronics,2.0,86.34,0.0,Europe,Debit Card
+ORD-10587,2025-05-30,CUST-1346,Insulated Water Bottle,Sports & Outdoors,,27.04,0.0,North America,Credit Card
+ORD-10588,2025-03-31,CUST-1221,Running Shoes,Apparel,1.0,95.48,0.1,North America,PayPal
+ORD-10589,2025-01-12,CUST-1022,Wireless Noise-Canceling Headphones,Electronics,1.0,151.46,0.1,Asia Pacific,Credit Card
+ORD-10590,2025-12-14,CUST-1126,Yoga Mat Pro,Sports & Outdoors,1.0,46.38,0.05,North America,Credit Card
+ORD-10591,2025-07-11,CUST-1083,Mechanical Keyboard,Electronics,1.0,87.37,0.05,North America,Credit Card
+ORD-10592,2025-05-18,CUST-1334,4K USB-C Monitor,Electronics,3.0,335.47,0.1,North America,Debit Card
+ORD-10593,2025-09-05,CUST-1188,Insulated Water Bottle,Sports & Outdoors,1.0,27.46,0.0,North America,PayPal
+ORD-10594,2025-01-04,CUST-1262,Cotton Hoodie,Apparel,3.0,54.39,0.1,Asia Pacific,PayPal
+ORD-10595,2025-05-06,CUST-1391,Mechanical Keyboard,Electronics,1.0,90.06,0.05,Latin America,Credit Card
+ORD-10596,2025-10-11,CUST-1388,Stainless Steel Coffee Maker,Kitchen,2.0,119.8,0.0,Asia Pacific,Credit Card
+ORD-10597,2025-09-17,CUST-1078,Mechanical Keyboard,Electronics,1.0,91.43,0.0,North America,Credit Card
+ORD-10598,2025-12-27,CUST-1244,Stainless Steel Coffee Maker,Kitchen,3.0,121.38,0.05,North America,PayPal
+ORD-10599,2025-09-13,CUST-1385,Air Fryer 5L,Kitchen,1.0,106.06,0.0,Latin America,Debit Card
+ORD-10600,2025-07-22,CUST-1299,Air Fryer 5L,Kitchen,3.0,109.24,0.0,North America,Debit Card
+ORD-10601,2025-10-31,CUST-1241,Air Fryer 5L,Kitchen,3.0,112.39,0.15,North America,PayPal
+ORD-10602,2025-12-08,CUST-1181,Smart Fitness Watch,Electronics,2.0,205.21,0.2,Europe,Credit Card
+ORD-10603,2025-10-17,CUST-1090,Insulated Water Bottle,Sports & Outdoors,5.0,27.02,0.0,North America,Debit Card
+ORD-10604,2025-12-22,CUST-1346,Air Fryer 5L,Kitchen,1.0,108.43,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-10605,2025-11-06,CUST-1293,Insulated Water Bottle,Sports & Outdoors,3.0,28.41,0.0,North America,UPI / Digital Wallet
+ORD-10606,2025-11-29,CUST-1433,Wireless Noise-Canceling Headphones,Electronics,3.0,154.96,0.0,Latin America,PayPal
+ORD-10607,2025-02-25,CUST-1300,LED Desk Lamp,Home & Office,1.0,41.26,0.1,Europe,Debit Card
+ORD-10608,2025-10-21,CUST-1185,Ergonomic Office Chair,Home & Office,2.0,268.68,0.0,North America,UPI / Digital Wallet
+ORD-10609,2025-07-08,CUST-1435,Wireless Noise-Canceling Headphones,Electronics,1.0,145.02,0.0,Asia Pacific,Debit Card
+ORD-10610,2025-08-19,CUST-1008,4K USB-C Monitor,Electronics,2.0,337.27,0.0,Europe,Credit Card
+ORD-10611,2025-09-25,CUST-1024,LED Desk Lamp,Home & Office,3.0,39.71,0.1,Latin America,Credit Card
+ORD-10612,2025-12-24,,Insulated Water Bottle,Sports & Outdoors,1.0,28.84,0.05,North America,Debit Card
+ORD-10613,2025-12-28,CUST-1360,4K USB-C Monitor,Electronics,1.0,354.8,0.05,North America,Credit Card
+ORD-10614,2025-05-10,CUST-1388,Running Shoes,Apparel,1.0,94.73,0.1,North America,UPI / Digital Wallet
+ORD-10615,2025-10-22,CUST-1447,Stainless Steel Coffee Maker,Kitchen,0.0,122.0,0.0,Asia Pacific,Debit Card
+ORD-10616,10/27/2025,CUST-1153,Yoga Mat Pro,Sports & Outdoors,3.0,43.61,0.05,Asia Pacific,PayPal
+ORD-10617,2025-06-02,CUST-1060,LED Desk Lamp,Home & Office,2.0,40.5,0.05,Europe,UPI / Digital Wallet
+ORD-10618,2025-03-01,CUST-1331,Standing Desk Mat,Home & Office,1.0,,0.0,Europe,Debit Card
+ORD-10619,2025-01-19,CUST-1254,Air Fryer 5L,Kitchen,2.0,112.23,0.1,Asia Pacific,Credit Card
+ORD-10620,2025-11-04,CUST-1221,Cotton Hoodie,Apparel,1.0,56.29,0.0,Europe,PayPal
+ORD-10621,2025-07-27,CUST-1236,Standing Desk Mat,Home & Office,1.0,50.28,0.0,North America,Credit Card
+ORD-10622,2025-12-28,CUST-1223,Standing Desk Mat,Home & Office,3.0,50.24,0.1,North America,Credit Card
+ORD-10623,2025-07-17,CUST-1072,Air Fryer 5L,Kitchen,1.0,108.22,0.05,Asia Pacific,PayPal
+ORD-10624,2025-12-26,CUST-1409,Insulated Water Bottle,Sports & Outdoors,1.0,28.03,0.1,Europe,Credit Card
+ORD-10625,2025-06-27,CUST-1393,Wireless Noise-Canceling Headphones,Electronics,1.0,147.24,0.0,North America,Credit Card
+ORD-10626,2025-11-09,CUST-1394,Standing Desk Mat,Home & Office,0.0,47.92,0.05,Asia Pacific,UPI / Digital Wallet
+ORD-10627,2025-02-10,CUST-1099,Standing Desk Mat,Home & Office,2.0,48.52,0.2,Asia Pacific,Credit Card
+ORD-10628,2025-08-20,CUST-1201,Cotton Hoodie,Apparel,1.0,53.91,0.1,Europe,PayPal
+ORD-10629,2025-11-11,CUST-1249,Standing Desk Mat,Home & Office,2.0,50.19,0.0,Europe,Debit Card
+ORD-10630,2025-12-13,CUST-1097,LED Desk Lamp,Home & Office,1.0,40.43,0.1,Asia Pacific,Credit Card
+ORD-10631,2025-11-17,CUST-1088,Travel Backpack,Accessories,1.0,74.86,0.0,North America,Credit Card
+ORD-10632,2025-01-18,CUST-1092,LED Desk Lamp,Home & Office,2.0,39.11,0.0,Asia Pacific,Credit Card
+ORD-10633,06/12/2025,CUST-1140,Smart Fitness Watch,Electronics,2.0,196.16,0.2,Europe,Credit Card
+ORD-10634,2025-01-23,CUST-1381,4K USB-C Monitor,Electronics,1.0,349.5,0.15,North America,UPI / Digital Wallet
+ORD-10635,2025-02-22,CUST-1265,Wireless Noise-Canceling Headphones,Electronics,3.0,154.08,0.0,Asia Pacific,Credit Card
+ORD-10636,2025-10-02,CUST-1316,Wireless Noise-Canceling Headphones,Electronics,1.0,153.56,0.0,Asia Pacific,Credit Card
+ORD-10637,2025-10-15,CUST-1063,LED Desk Lamp,Home & Office,1.0,39.33,0.15,Europe,PayPal
+ORD-10638,2025-11-03,CUST-1248,Yoga Mat Pro,Sports & Outdoors,1.0,44.15,0.2,North America,PayPal
+ORD-10639,2025-11-28,CUST-1123,Insulated Water Bottle,Sports & Outdoors,2.0,27.54,0.1,Asia Pacific,Debit Card
+ORD-10640,2025-10-24,CUST-1140,Wireless Noise-Canceling Headphones,Electronics,1.0,146.02,0.0,Asia Pacific,Credit Card
+ORD-10641,2025-11-11,CUST-1253,Stainless Steel Coffee Maker,Kitchen,3.0,123.69,0.1,Asia Pacific,Credit Card
+ORD-10642,2025-01-23,CUST-1103,Smart Fitness Watch,Electronics,1.0,195.83,0.0,North America,Credit Card
+ORD-10643,2025-04-18,CUST-1249,Cotton Hoodie,Apparel,1.0,55.42,0.1,Asia Pacific,PayPal
+ORD-10644,2025-09-13,CUST-1076,Smart Fitness Watch,Electronics,1.0,202.67,0.1,North America,Credit Card
+ORD-10645,2025-11-26,CUST-1026,Air Fryer 5L,Kitchen,1.0,109.62,0.1, NORTH AMERICA,Credit Card
+ORD-10646,2025-01-03,CUST-1039,Mechanical Keyboard,Electronics,1.0,90.7,0.0,Europe,PayPal
+ORD-10647,2025-08-05,CUST-1034,Air Fryer 5L,Kitchen,1.0,108.32,0.0,North America,PayPal
+ORD-10648,2025-10-03,CUST-1157,LED Desk Lamp,Home & Office,2.0,40.95,0.0,Asia Pacific,Credit Card
+ORD-10649,2025-01-14,CUST-1279,Insulated Water Bottle,Sports & Outdoors,1.0,29.05,0.0,Europe,UPI / Digital Wallet
+ORD-10650,2025-06-23,CUST-1006,4K USB-C Monitor,Electronics,1.0,349.02,0.1,North America,Credit Card
+ORD-10651,2025-12-06,CUST-1299,Cotton Hoodie,Apparel,1.0,54.41,0.1,North America,PayPal
+ORD-10652,2025-10-01,CUST-1291,Standing Desk Mat,Home & Office,1.0,50.24,0.0,Latin America,PayPal
+ORD-10653,2025-04-20,CUST-1049,Insulated Water Bottle,Sports & Outdoors,4.0,28.18,0.15,Europe,Credit Card
+ORD-10654,2025-11-25,CUST-1033,Running Shoes,Apparel,3.0,95.53,0.15,Asia Pacific,Credit Card
+ORD-10655,2025-06-03,CUST-1054,Travel Backpack,Accessories,1.0,77.11,0.0,Europe,PayPal
+ORD-10656,11/25/2025,CUST-1414,4K USB-C Monitor,Electronics,,352.52,0.15,Asia Pacific,PayPal
+ORD-10657,2025-05-14,,Mechanical Keyboard,Electronics,1.0,91.25,0.0,North America,Debit Card
+ORD-10658,2025-09-02,CUST-1289,4K USB-C Monitor,Electronics,4.0,358.45,0.2,Asia Pacific,Credit Card
+ORD-10659,2025-06-21,CUST-1395,4K USB-C Monitor,Electronics,3.0,339.89,0.0,North America,UPI / Digital Wallet
+ORD-10660,2025-05-05,CUST-1411,Stainless Steel Coffee Maker,Kitchen,1.0,122.59,0.05,North America,Credit Card
+ORD-10661,2025-12-04,CUST-1447,Travel Backpack,Accessories,3.0,74.71,0.0,North America,Credit Card
+ORD-10662,2025-03-30,CUST-1210,Travel Backpack,Accessories,1.0,74.35,0.1,Latin America,PayPal
+ORD-10663,2025-02-10,CUST-1175,Standing Desk Mat,Home & Office,1.0,49.68,0.0,Europe,Credit Card
+ORD-10664,2025-05-31,CUST-1421,Air Fryer 5L,Kitchen,3.0,110.61,0.0,North America,Credit Card
+ORD-10665,2025-10-16,CUST-1061,Running Shoes,Apparel,3.0,92.37,0.15,Europe,Credit Card
+ORD-10666,2025-11-13,CUST-1357,Cotton Hoodie,Apparel,1.0,54.07,0.0,Asia Pacific,PayPal
+ORD-10667,2025-12-31,CUST-1102,Smart Fitness Watch,Electronics,1.0,194.92,0.15,North America,Credit Card
+ORD-10668,2025-05-13,,Standing Desk Mat,Home & Office,3.0,50.91,0.05,Europe,Credit Card
+ORD-10669,2025-06-25,CUST-1031,Running Shoes,Apparel,1.0,91.93,0.0,Europe,Credit Card
+ORD-10670,2025-03-07,CUST-1016,Mechanical Keyboard,Electronics,3.0,86.4,0.05,North America,Credit Card
+ORD-10671,2025-08-27,CUST-1328,LED Desk Lamp,Home & Office,1.0,39.59,0.05,Europe,UPI / Digital Wallet
+ORD-10672,2025-12-31,CUST-1241,Travel Backpack,Accessories,1.0,73.18,0.05,Europe,Credit Card
+ORD-10673,2025-10-11,CUST-1249,Travel Backpack,Accessories,3.0,77.87,0.15,Europe,UPI / Digital Wallet
+ORD-10674,2025-09-04,CUST-1232,Cotton Hoodie,Apparel,1.0,53.95,0.0,Europe,Credit Card
+ORD-10675,2025-06-19,CUST-1172,Yoga Mat Pro,Sports & Outdoors,4.0,43.67,0.0,Asia Pacific,Credit Card
+ORD-10676,2025-12-11,CUST-1060,4K USB-C Monitor,Electronics,3.0,344.58,0.0,North America,Credit Card
+ORD-10677,2025-07-30,CUST-1309,Mechanical Keyboard,electronics ,1.0,89.75,0.0,North America,Credit Card
+ORD-10678,2025-03-06,CUST-1132,Stainless Steel Coffee Maker,Kitchen,1.0,117.37,0.0,Europe,Debit Card
+ORD-10679,2025-06-09,CUST-1119,Stainless Steel Coffee Maker,Kitchen,1.0,118.48,0.2,North America,Credit Card
+ORD-10680,2025-02-01,CUST-1120,Standing Desk Mat,Home & Office,1.0,50.09,0.0,North America,PayPal
+ORD-10681,2025-04-05,CUST-1275,Air Fryer 5L,Kitchen,2.0,112.67,0.0,Latin America,Debit Card
+ORD-10682,01/09/2025,CUST-1095,Ergonomic Office Chair,Home & Office,2.0,257.99,0.0,North America,Credit Card
+ORD-10683,2025-07-13,CUST-1044,Insulated Water Bottle,Sports & Outdoors,1.0,28.14,0.0,Latin America,PayPal
+ORD-10684,2025-09-18,CUST-1287,Mechanical Keyboard,Electronics,1.0,89.22,0.05,Asia Pacific,PayPal
+ORD-10685,2025-06-01,CUST-1271,Mechanical Keyboard,Electronics,1.0,88.73,0.1,Latin America,Credit Card
+ORD-10686,2025-06-30,CUST-1266,Smart Fitness Watch,Electronics,1.0,197.93,0.0,Latin America,PayPal
+ORD-10687,2025-12-21,CUST-1162,Smart Fitness Watch,Electronics,1.0,202.56,0.0,Europe,Debit Card
+ORD-10688,2025-10-28,CUST-1318,Running Shoes,Apparel,1.0,95.84,0.1,Asia Pacific,Credit Card
+ORD-10689,2025-08-15,CUST-1280,LED Desk Lamp,Home & Office,3.0,38.53,0.0,North America,PayPal
+ORD-10690,2025-05-09,CUST-1434,4K USB-C Monitor,Electronics,1.0,349.17,0.1,North America,Credit Card
+ORD-10691,2025-12-06,CUST-1445,Insulated Water Bottle,Sports & Outdoors,1.0,28.4,0.05,North America,Credit Card
+ORD-10692,2025-04-19,CUST-1234,Stainless Steel Coffee Maker,Kitchen,1.0,121.38,0.0,North America,Debit Card
+ORD-10693,2025-05-25,CUST-1015,Wireless Noise-Canceling Headphones,Electronics,1.0,150.39,0.05,North America,Credit Card
+ORD-10694,2025-12-09,CUST-1411,Mechanical Keyboard,Electronics,2.0,89.97,0.0,Europe,Credit Card
+ORD-10695,2025-08-11,CUST-1097,Smart Fitness Watch,Electronics,1.0,196.98,0.05,North America,PayPal
+ORD-10696,2025-10-25,CUST-1433,Air Fryer 5L,Kitchen,1.0,107.58,0.0,Latin America,PayPal
+ORD-10697,2025-09-02,CUST-1368,Mechanical Keyboard,Electronics,1.0,91.92,0.0,Europe,PayPal
+ORD-10698,2025-09-24,CUST-1076,Wireless Noise-Canceling Headphones,Electronics,2.0,145.99,0.05,North America,Credit Card
+ORD-10699,2025-05-15,CUST-1356,Wireless Noise-Canceling Headphones,Electronics,1.0,148.53,0.2,Latin America,PayPal
+ORD-10700,2025-04-21,CUST-1133,Stainless Steel Coffee Maker,Kitchen,3.0,123.0,0.0,Europe,Credit Card
+ORD-10701,2025-05-24,CUST-1410,Wireless Noise-Canceling Headphones,Electronics,2.0,154.61,0.0,Europe,Credit Card
+ORD-10702,2025-03-15,CUST-1167,Running Shoes,Apparel,1.0,91.77,0.0,Asia Pacific,Credit Card
+ORD-10703,12/01/2025,CUST-1377,Smart Fitness Watch,Electronics,3.0,195.53,0.0,North America,Credit Card
+ORD-10704,2025-05-08,CUST-1298,Air Fryer 5L,kitchen ,2.0,111.37,0.0,North America,Debit Card
+ORD-10705,2025-08-23,CUST-1095,LED Desk Lamp,Home & Office,2.0,39.64,0.0,Asia Pacific,Credit Card
+ORD-10706,2025-11-08,CUST-1095,LED Desk Lamp,Home & Office,1.0,39.46,0.15,Europe,PayPal
+ORD-10707,2025-11-06,CUST-1435,Wireless Noise-Canceling Headphones,Electronics,3.0,155.88,0.1,Latin America,UPI / Digital Wallet
+ORD-10708,2025-07-07,CUST-1344,Yoga Mat Pro,Sports & Outdoors,1.0,46.67,0.1,Asia Pacific,PayPal
+ORD-10709,2025-07-22,CUST-1126,Cotton Hoodie,apparel ,1.0,55.98,0.05,Europe,Credit Card
+ORD-10710,2025-12-30,CUST-1016,Wireless Noise-Canceling Headphones,Electronics,1.0,145.87,0.1,Asia Pacific,Credit Card
+ORD-10711,2025-10-02,CUST-1319,Smart Fitness Watch,Electronics,3.0,200.08,0.2,North America,PayPal
+ORD-10712,2025-11-15,CUST-1443,Cotton Hoodie,Apparel,1.0,54.47,0.1,Europe,PayPal
+ORD-10713,2025-12-08,CUST-1104,Stainless Steel Coffee Maker,Kitchen,3.0,122.3,0.0,Europe,Credit Card
+ORD-10714,2025-11-07,CUST-1037,Smart Fitness Watch,Electronics,2.0,200.14,0.0,North America,Credit Card
+ORD-10715,2025-03-29,CUST-1430,Smart Fitness Watch,Electronics,1.0,197.38,0.1,North America,Credit Card
+ORD-10716,2025-08-23,CUST-1042,Air Fryer 5L,Kitchen,1.0,109.57,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10717,2025-02-18,CUST-1396,Insulated Water Bottle,Sports & Outdoors,1.0,27.99,0.05,Latin America,Debit Card
+ORD-10718,2025-09-24,CUST-1177,Stainless Steel Coffee Maker,Kitchen,2.0,116.84,0.1,Latin America,Debit Card
+ORD-10719,2025-12-21,CUST-1195,Travel Backpack,Accessories,1.0,74.82,0.0,Latin America,PayPal
+ORD-10720,2025-08-04,CUST-1425,Standing Desk Mat,Home & Office,1.0,48.94,0.05,Europe,Credit Card
+ORD-10721,2025-07-05,CUST-1391,Mechanical Keyboard,Electronics,1.0,92.23,0.0,Europe,PayPal
+ORD-10722,2025-01-17,CUST-1289,LED Desk Lamp,Home & Office,1.0,39.34,0.2,Asia Pacific,Credit Card
+ORD-10723,2025-12-22,CUST-1092,Ergonomic Office Chair,Home & Office,3.0,266.71,0.0,Europe,PayPal
+ORD-10724,2025-02-19,CUST-1234,4K USB-C Monitor,Electronics,2.0,338.62,0.1,North America,Debit Card
+ORD-10725,2025-01-20,CUST-1124,Wireless Noise-Canceling Headphones,Electronics,5.0,147.82,0.0,North America,PayPal
+ORD-10726,2025-04-23,CUST-1209,Ergonomic Office Chair,Home & Office,1.0,260.18,0.05,Asia Pacific,Debit Card
+ORD-10727,2025-01-31,CUST-1070,Insulated Water Bottle,Sports & Outdoors,3.0,,0.0,North America,Credit Card
+ORD-10728,2025-07-13,CUST-1205,Wireless Noise-Canceling Headphones,Electronics,1.0,146.53,0.1,Latin America,Credit Card
+ORD-10729,2025-08-06,CUST-1292,LED Desk Lamp,Home & Office,1.0,40.1,0.1,Europe,UPI / Digital Wallet
+ORD-10730,2025-05-20,CUST-1276,Air Fryer 5L,Kitchen,1.0,108.59,0.0,North America,Debit Card
+ORD-10731,2025-01-24,CUST-1311,Air Fryer 5L,Kitchen,1.0,105.79,0.1,Asia Pacific,Credit Card
+ORD-10732,2025-02-23,CUST-1417,Yoga Mat Pro,Sports & Outdoors,1.0,44.79,0.0,Europe,Credit Card
+ORD-10733,2025-06-16,CUST-1185,Yoga Mat Pro,Sports & Outdoors,1.0,45.02,0.15,Europe,Credit Card
+ORD-10734,2025-01-29,CUST-1315,Insulated Water Bottle,Sports & Outdoors,1.0,28.76,0.15,Europe,PayPal
+ORD-10735,2025-10-10,CUST-1409,Wireless Noise-Canceling Headphones,Electronics,3.0,149.61,0.0,North America,PayPal
+ORD-10736,2025-04-07,CUST-1415,LED Desk Lamp,Home & Office,2.0,39.27,0.1,North America,Credit Card
+ORD-10737,2025-05-16,CUST-1221,Air Fryer 5L,Kitchen,2.0,110.08,0.1,Europe,Debit Card
+ORD-10738,2025-06-20,CUST-1316,4K USB-C Monitor,Electronics,2.0,350.56,0.0,Asia Pacific,PayPal
+ORD-10739,2025-06-29,CUST-1120,Wireless Noise-Canceling Headphones,Electronics,3.0,154.38,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10740,2025-01-01,CUST-1259,4K USB-C Monitor,Electronics,1.0,,0.05,Latin America,PayPal
+ORD-10741,2025-02-24,CUST-1052,LED Desk Lamp,Home & Office,2.0,40.81,0.0,North America,Credit Card
+ORD-10742,2025-11-28,CUST-1331,LED Desk Lamp,Home & Office,1.0,39.2,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-10743,2025-01-01,CUST-1399,Smart Fitness Watch,Electronics,2.0,202.63,0.0,Latin America,Credit Card
+ORD-10744,2025-08-03,CUST-1295,Running Shoes,Apparel,3.0,94.79,0.0,Asia Pacific,Credit Card
+ORD-10745,2025-07-27,CUST-1199,Cotton Hoodie,Apparel,1.0,55.35,0.05,Latin America,Credit Card
+ORD-10746,2025-05-28,CUST-1113,Smart Fitness Watch,Electronics,3.0,201.41,0.1,North America,UPI / Digital Wallet
+ORD-10747,2025-07-04,CUST-1021,Cotton Hoodie,Apparel,2.0,56.11,0.1,North America,Credit Card
+ORD-10748,2025-11-05,CUST-1340,Wireless Noise-Canceling Headphones,Electronics,1.0,147.64,0.05,Asia Pacific,PayPal
+ORD-10749,2025-11-22,CUST-1095,Cotton Hoodie,Apparel,4.0,54.31,0.0,North America,Credit Card
+ORD-10750,2025-04-29,CUST-1105,Travel Backpack,Accessories,5.0,73.63,0.0,North America,PayPal
+ORD-10751,2025-05-24,CUST-1038,Wireless Noise-Canceling Headphones,Electronics,5.0,146.05,0.1,North America,Credit Card
+ORD-10752,2025-04-21,CUST-1123,Yoga Mat Pro,Sports & Outdoors,1.0,44.09,0.05,Europe,Debit Card
+ORD-10753,2025-07-23,CUST-1401,Travel Backpack,Accessories,4.0,72.2,0.05,North America,Debit Card
+ORD-10754,2025-10-05,CUST-1160,Cotton Hoodie,Apparel,2.0,56.5,0.1,North America,Debit Card
+ORD-10755,2025-04-16,CUST-1108,Travel Backpack,Accessories,1.0,72.86,0.0,North America,Debit Card
+ORD-10756,2025-05-27,CUST-1050,Stainless Steel Coffee Maker,Kitchen,3.0,123.23,0.0,Europe,Credit Card
+ORD-10757,2025-12-14,CUST-1054,Wireless Noise-Canceling Headphones,Electronics,1.0,151.39,0.1,Europe,PayPal
+ORD-10758,2025-01-23,CUST-1121,Running Shoes,Apparel,3.0,94.49,0.1,Europe,PayPal
+ORD-10759,2025-07-16,CUST-1273,Air Fryer 5L,Kitchen,2.0,114.04,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10760,2025-10-14,CUST-1155,Air Fryer 5L,Kitchen,3.0,107.85,0.05,Asia Pacific,Credit Card
+ORD-10761,2025-03-13,CUST-1216,LED Desk Lamp,Home & Office,1.0,39.2,0.2,Asia Pacific,PayPal
+ORD-10762,2025-01-23,CUST-1347,Stainless Steel Coffee Maker,Kitchen,2.0,116.57,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10763,2025-03-08,CUST-1157,Smart Fitness Watch,Electronics,1.0,193.82,0.0,North America,Credit Card
+ORD-10764,2025-12-12,CUST-1274,Insulated Water Bottle,Sports & Outdoors,1.0,27.38,0.0,Asia Pacific,Credit Card
+ORD-10765,2025-01-05,CUST-1389,Wireless Noise-Canceling Headphones,Electronics,1.0,150.1,0.0,Asia Pacific,Credit Card
+ORD-10766,2025-03-30,CUST-1082,Insulated Water Bottle,Sports & Outdoors,1.0,27.43,0.2,North America,Credit Card
+ORD-10767,2025-01-15,CUST-1383,Running Shoes,Apparel,1.0,94.45,0.1,North America,Credit Card
+ORD-10768,2025-02-23,CUST-1167,LED Desk Lamp,Home & Office,1.0,40.63,0.15,Europe,PayPal
+ORD-10769,2025-09-13,CUST-1091,Standing Desk Mat,Home & Office,2.0,50.66,0.0, ASIA PACIFIC,PayPal
+ORD-10770,2025-04-21,CUST-1025,Mechanical Keyboard,Electronics,1.0,86.09,0.0,Asia Pacific,Debit Card
+ORD-10771,2025-08-25,CUST-1174,Travel Backpack,Accessories,3.0,72.59,0.0,North America,PayPal
+ORD-10772,2025-09-02,CUST-1334,Insulated Water Bottle,Sports & Outdoors,1.0,29.1,0.0,Latin America,Credit Card
+ORD-10773,2025-11-24,CUST-1297,Ergonomic Office Chair,Home & Office,2.0,261.07,0.05,Europe,Credit Card
+ORD-10774,2025-01-03,CUST-1322,Smart Fitness Watch,Electronics,4.0,194.16,0.1,Europe,Credit Card
+ORD-10775,2025-11-25,CUST-1397,4K USB-C Monitor,Electronics,3.0,348.36,0.0,Asia Pacific,Debit Card
+ORD-10776,2025-09-12,CUST-1287,LED Desk Lamp,Home & Office,1.0,39.78,0.15,North America,Credit Card
+ORD-10777,2025-03-19,CUST-1229,Cotton Hoodie,Apparel,2.0,52.96,0.0,Europe,UPI / Digital Wallet
+ORD-10778,2025-11-03,CUST-1018,Insulated Water Bottle,Sports & Outdoors,1.0,27.38,0.1,Asia Pacific,PayPal
+ORD-10779,2025-11-26,CUST-1371,4K USB-C Monitor,Electronics,1.0,348.32,0.2,Asia Pacific,PayPal
+ORD-10780,2025-04-26,CUST-1166,Running Shoes,Apparel,1.0,93.32,0.0,Asia Pacific,Debit Card
+ORD-10781,2025-12-12,CUST-1205,Ergonomic Office Chair,Home & Office,1.0,253.49,0.0,Asia Pacific,PayPal
+ORD-10782,2025-07-13,CUST-1400,Running Shoes,Apparel,2.0,92.47,0.2,North America,Credit Card
+ORD-10783,2025-09-07,CUST-1222,4K USB-C Monitor,Electronics,1.0,358.95,0.05,North America,Credit Card
+ORD-10784,2025-12-28,CUST-1281,Air Fryer 5L,Kitchen,1.0,112.99,0.05,Europe,Debit Card
+ORD-10785,2025-06-08,CUST-1333,Cotton Hoodie,Apparel,2.0,54.64,0.0,North America,Credit Card
+ORD-10786,2025-11-14,CUST-1113,4K USB-C Monitor,Electronics,1.0,356.03,0.0,North America,Credit Card
+ORD-10787,2025-05-22,CUST-1124,Insulated Water Bottle,Sports & Outdoors,,28.66,0.1,Europe,Debit Card
+ORD-10788,2025-11-10,CUST-1099,Travel Backpack,Accessories,1.0,73.98,0.2,North America,PayPal
+ORD-10789,2025-09-06,CUST-1356,Smart Fitness Watch,Electronics,2.0,193.51,0.0,North America,Credit Card
+ORD-10790,2025-04-11,CUST-1051,Wireless Noise-Canceling Headphones,Electronics,1.0,144.19,0.05, EUROPE,Credit Card
+ORD-10791,2025-06-28,CUST-1311,Air Fryer 5L,Kitchen,1.0,106.31,0.1,Latin America,Credit Card
+ORD-10792,2025-05-22,CUST-1435,Mechanical Keyboard,Electronics,2.0,90.15,0.15,North America,Credit Card
+ORD-10793,2025-02-06,CUST-1020,Wireless Noise-Canceling Headphones,Electronics,3.0,153.97,0.1,North America,PayPal
+ORD-10794,2025-01-14,CUST-1040,LED Desk Lamp,Home & Office,1.0,39.88,0.1,North America,Credit Card
+ORD-10795,2025-06-02,CUST-1262,Insulated Water Bottle,Sports & Outdoors,5.0,28.11,0.05,North America,Credit Card
+ORD-10796,2025-01-09,CUST-1261,Mechanical Keyboard,Electronics,1.0,86.36,0.1,North America,Credit Card
+ORD-10797,2025-03-20,CUST-1278,Mechanical Keyboard,Electronics,2.0,91.35,0.05,Europe,PayPal
+ORD-10798,2025-10-19,CUST-1298,Running Shoes,Apparel,3.0,96.0,0.0,North America,PayPal
+ORD-10799,2025-10-13,CUST-1262,Standing Desk Mat,Home & Office,2.0,48.15,0.1, NORTH AMERICA,PayPal
+ORD-10800,2025-10-23,CUST-1010,Running Shoes,Apparel,1.0,97.07,0.1,Europe,Credit Card
+ORD-10801,2025-05-22,CUST-1398,LED Desk Lamp,Home & Office,1.0,38.93,0.2,Europe,Debit Card
+ORD-10802,2025-12-05,CUST-1179,Travel Backpack,Accessories,1.0,75.8,0.0,North America,PayPal
+ORD-10803,2025-09-03,CUST-1087,Air Fryer 5L,Kitchen,1.0,113.83,0.0,Latin America,PayPal
+ORD-10804,2025-03-02,CUST-1331,Smart Fitness Watch,Electronics,1.0,205.77,0.0,Europe,PayPal
+ORD-10805,2025-03-10,CUST-1007,Running Shoes,Apparel,2.0,93.16,0.1,Europe,PayPal
+ORD-10806,2025-10-08,CUST-1106,Standing Desk Mat,Home & Office,5.0,51.41,0.0,North America,Credit Card
+ORD-10807,2025-03-23,CUST-1286,Smart Fitness Watch,Electronics,3.0,197.42,0.1, LATIN AMERICA,Debit Card
+ORD-10808,2025-08-03,CUST-1261,Smart Fitness Watch,Electronics,2.0,207.25,0.0,North America,Credit Card
+ORD-10809,2025-12-29,CUST-1091,Insulated Water Bottle,Sports & Outdoors,5.0,27.19,0.0,Asia Pacific,Credit Card
+ORD-10810,2025-01-02,CUST-1099,Wireless Noise-Canceling Headphones,Electronics,1.0,146.6,0.0,North America,Credit Card
+ORD-10811,2025-01-08,CUST-1051,Mechanical Keyboard,Electronics,3.0,88.46,0.0,North America,PayPal
+ORD-10812,2025-12-30,CUST-1236,Smart Fitness Watch,Electronics,1.0,201.07,0.0,Europe,PayPal
+ORD-10813,2025-08-31,CUST-1306,LED Desk Lamp,Home & Office,1.0,38.47,0.0,North America,PayPal
+ORD-10814,2025-03-03,CUST-1394,LED Desk Lamp,Home & Office,1.0,39.66,0.1,North America,Credit Card
+ORD-10815,2025-12-06,CUST-1293,Standing Desk Mat,Home & Office,3.0,48.57,0.2,Latin America,Credit Card
+ORD-10816,2025-12-02,CUST-1439,Mechanical Keyboard,Electronics,2.0,87.42,0.05,Europe,Credit Card
+ORD-10817,2025-08-13,CUST-1029,Wireless Noise-Canceling Headphones,Electronics,1.0,151.21,0.0,Latin America,Credit Card
+ORD-10818,2025-09-13,CUST-1377,Air Fryer 5L,Kitchen,4.0,109.79,0.0,Europe,PayPal
+ORD-10819,2025-05-04,CUST-1143,Ergonomic Office Chair,Home & Office,3.0,256.31,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10820,2025-01-24,CUST-1033,Air Fryer 5L,Kitchen,2.0,113.38,0.05,Europe,Debit Card
+ORD-10821,2025-09-03,CUST-1337,Wireless Noise-Canceling Headphones,Electronics,1.0,153.0,0.1,North America,PayPal
+ORD-10822,2025-05-13,CUST-1101,Wireless Noise-Canceling Headphones,Electronics,2.0,147.12,0.0,Europe,Credit Card
+ORD-10823,2025-09-28,CUST-1076,4K USB-C Monitor,Electronics,3.0,355.23,0.0,Latin America,Credit Card
+ORD-10824,2025-11-20,CUST-1009,LED Desk Lamp,Home & Office,2.0,40.19,0.1,Europe,PayPal
+ORD-10825,2025-01-09,CUST-1407,Ergonomic Office Chair,Home & Office,1.0,260.01,0.0,Asia Pacific,PayPal
+ORD-10826,2025-09-04,CUST-1414,Yoga Mat Pro,Sports & Outdoors,2.0,45.78,0.0,Asia Pacific,Debit Card
+ORD-10827,2025-04-17,CUST-1321,Ergonomic Office Chair,Home & Office,3.0,261.73,0.05,Latin America,Credit Card
+ORD-10828,2025-12-01,CUST-1064,Stainless Steel Coffee Maker,Kitchen,2.0,122.89,0.05,North America,PayPal
+ORD-10829,2025-04-26,CUST-1164,Stainless Steel Coffee Maker,Kitchen,1.0,115.15,0.0,Europe,Credit Card
+ORD-10830,2025-09-09,CUST-1364,Wireless Noise-Canceling Headphones,Electronics,2.0,153.27,0.05,North America,PayPal
+ORD-10831,2025-08-19,CUST-1255,Standing Desk Mat,Home & Office,1.0,47.63,0.0,Latin America,PayPal
+ORD-10832,2025-06-21,CUST-1282,Mechanical Keyboard,Electronics,3.0,92.83,0.0,Asia Pacific,PayPal
+ORD-10833,2025-10-03,CUST-1435,LED Desk Lamp,Home & Office,1.0,40.3,0.1,North America,PayPal
+ORD-10834,2025-10-19,CUST-1033,Wireless Noise-Canceling Headphones,Electronics,1.0,154.87,0.0,North America,Credit Card
+ORD-10835,2025-08-24,CUST-1116,Yoga Mat Pro,Sports & Outdoors,,44.61,0.1,Asia Pacific,Debit Card
+ORD-10836,2025-10-30,CUST-1232,Cotton Hoodie,Apparel,3.0,55.13,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10837,2025-12-27,CUST-1269,Wireless Noise-Canceling Headphones,Electronics,3.0,144.01,0.05,Asia Pacific,Credit Card
+ORD-10838,2025-06-29,CUST-1178,Air Fryer 5L,Kitchen,1.0,107.73,0.0,Latin America,Credit Card
+ORD-10839,2025-08-05,CUST-1323,Yoga Mat Pro,Sports & Outdoors,4.0,45.19,0.0,North America,Credit Card
+ORD-10840,2025-01-06,CUST-1268,Mechanical Keyboard,Electronics,5.0,89.66,0.2,North America,PayPal
+ORD-10841,2025-11-09,CUST-1046,Yoga Mat Pro,Sports & Outdoors,2.0,43.2,0.0,Europe,UPI / Digital Wallet
+ORD-10842,2025-08-07,CUST-1225,Air Fryer 5L,Kitchen,,106.49,0.0,North America,Credit Card
+ORD-10843,2025-06-25,CUST-1282,Cotton Hoodie,Apparel,2.0,53.67,0.15,Latin America,PayPal
+ORD-10844,2025-02-15,CUST-1070,Travel Backpack,Accessories,1.0,73.94,0.0, LATIN AMERICA,UPI / Digital Wallet
+ORD-10845,2025-12-05,CUST-1172,Wireless Noise-Canceling Headphones,Electronics,1.0,,0.0,Latin America,Credit Card
+ORD-10846,2025-06-20,CUST-1400,LED Desk Lamp,Home & Office,1.0,40.26,0.0,North America,Debit Card
+ORD-10847,2025-10-04,CUST-1064,Stainless Steel Coffee Maker,Kitchen,1.0,114.83,0.0,North America,Credit Card
+ORD-10848,2025-03-13,CUST-1158,Smart Fitness Watch,Electronics,1.0,203.31,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-10849,2025-12-22,CUST-1192,Mechanical Keyboard,Electronics,2.0,91.62,0.0,North America,PayPal
+ORD-10850,2025-03-25,CUST-1128,Travel Backpack,Accessories,1.0,76.84,0.0,Latin America,Credit Card
+ORD-10851,2025-04-04,CUST-1430,Wireless Noise-Canceling Headphones,Electronics,3.0,153.07,0.1,North America,PayPal
+ORD-10852,11/27/2025,CUST-1174,LED Desk Lamp,Home & Office,2.0,40.23,0.0,North America,Credit Card
+ORD-10853,2025-12-10,CUST-1216,Running Shoes,Apparel,3.0,94.84,0.1,Europe,Credit Card
+ORD-10854,2025-04-09,CUST-1363,Mechanical Keyboard,Electronics,1.0,90.01,0.0,North America,Credit Card
+ORD-10855,2025-07-19,CUST-1115,LED Desk Lamp,Home & Office,1.0,40.21,0.0,North America,PayPal
+ORD-10856,2025-10-21,CUST-1316,Travel Backpack,Accessories,1.0,75.18,0.0,Latin America,PayPal
+ORD-10857,2025-12-02,CUST-1305,LED Desk Lamp,Home & Office,3.0,39.13,0.15,North America,PayPal
+ORD-10858,2025-06-14,CUST-1259,Smart Fitness Watch,Electronics,2.0,196.64,0.0,North America,UPI / Digital Wallet
+ORD-10859,2025-08-06,CUST-1390,Wireless Noise-Canceling Headphones,Electronics,5.0,147.65,0.0,Europe,Debit Card
+ORD-10860,2025-10-24,CUST-1012,Cotton Hoodie,Apparel,,55.78,0.1,North America,Credit Card
+ORD-10861,2025-10-21,CUST-1139,4K USB-C Monitor,Electronics,1.0,346.82,0.0,Asia Pacific,Credit Card
+ORD-10862,2025-11-06,CUST-1253,Standing Desk Mat,Home & Office,2.0,48.86,0.1,North America,Debit Card
+ORD-10863,2025-08-25,CUST-1326,Wireless Noise-Canceling Headphones,Electronics,2.0,152.81,0.1,Europe,PayPal
+ORD-10864,2025-02-20,CUST-1170,LED Desk Lamp,Home & Office,5.0,41.44,0.05,Asia Pacific,Debit Card
+ORD-10865,2025-12-08,CUST-1385,Cotton Hoodie,Apparel,1.0,55.31,0.0,Europe,Credit Card
+ORD-10866,2025-11-28,CUST-1296,Standing Desk Mat,Home & Office,2.0,49.64,0.2,North America,PayPal
+ORD-10867,2025-11-10,CUST-1089,Travel Backpack,Accessories,1.0,75.89,0.05,Europe,Debit Card
+ORD-10868,2025-02-17,CUST-1441,4K USB-C Monitor,Electronics,1.0,344.12,0.0,North America,UPI / Digital Wallet
+ORD-10869,04/06/2025,CUST-1415,Standing Desk Mat,Home & Office,1.0,47.79,0.0,Europe,Credit Card
+ORD-10870,2025-10-25,CUST-1253,Running Shoes,Apparel,1.0,95.2,0.0,North America,Credit Card
+ORD-10871,2025-01-11,CUST-1296,LED Desk Lamp,Home & Office,1.0,41.45,0.05,Europe,Debit Card
+ORD-10872,2025-12-27,CUST-1041,Mechanical Keyboard,Electronics,1.0,88.38,0.15,Asia Pacific,PayPal
+ORD-10873,2025-06-14,CUST-1169,Running Shoes,Apparel,1.0,95.33,0.2,Europe,Credit Card
+ORD-10874,2025-10-17,CUST-1440,Ergonomic Office Chair,Home & Office,1.0,262.29,0.0,Europe,PayPal
+ORD-10875,2025-12-04,CUST-1354,Stainless Steel Coffee Maker,Kitchen,2.0,121.05,0.1,North America,PayPal
+ORD-10876,2025-06-20,CUST-1072,Travel Backpack,Accessories,1.0,72.8,0.0,North America,Credit Card
+ORD-10877,2025-05-22,CUST-1236,Smart Fitness Watch,Electronics,2.0,195.06,0.0,North America,Credit Card
+ORD-10878,2025-09-08,CUST-1290,Mechanical Keyboard,Electronics,5.0,90.26,0.0,North America,Credit Card
+ORD-10879,2025-08-30,CUST-1168,Wireless Noise-Canceling Headphones,Electronics,2.0,154.15,0.0,Europe,PayPal
+ORD-10880,2025-06-26,CUST-1014,Ergonomic Office Chair,Home & Office,2.0,269.09,0.0,Asia Pacific,Debit Card
+ORD-10881,2025-09-06,CUST-1209,Smart Fitness Watch,Electronics,3.0,200.55,0.0,Asia Pacific,PayPal
+ORD-10882,2025-12-16,CUST-1275,Insulated Water Bottle,Sports & Outdoors,1.0,27.88,0.15,Europe,PayPal
+ORD-10883,2025-07-18,CUST-1022,Smart Fitness Watch,Electronics,3.0,205.22,0.1,North America,UPI / Digital Wallet
+ORD-10884,2025-04-02,CUST-1436,Air Fryer 5L,Kitchen,1.0,111.12,0.0,Europe,Credit Card
+ORD-10885,2025-06-14,CUST-1144,4K USB-C Monitor,Electronics,3.0,335.63,0.0, ASIA PACIFIC,UPI / Digital Wallet
+ORD-10886,2025-06-20,CUST-1161,Ergonomic Office Chair,Home & Office,1.0,261.32,0.1,Asia Pacific,Credit Card
+ORD-10887,2025-03-05,CUST-1295,Mechanical Keyboard,Electronics,2.0,86.87,0.1,North America,Credit Card
+ORD-10888,2025-03-19,CUST-1149,Insulated Water Bottle,Sports & Outdoors,4.0,27.3,0.15,Asia Pacific,Credit Card
+ORD-10889,2025-10-05,CUST-1258,LED Desk Lamp,Home & Office,1.0,40.46,0.0,Asia Pacific,Credit Card
+ORD-10890,2025-05-30,CUST-1180,Ergonomic Office Chair,Home & Office,5.0,258.09,0.1,North America,UPI / Digital Wallet
+ORD-10891,2025-12-20,CUST-1289,Running Shoes,Apparel,2.0,94.64,0.15,Europe,PayPal
+ORD-10892,2025-04-22,CUST-1104,Stainless Steel Coffee Maker,Kitchen,1.0,116.91,0.1,North America,Credit Card
+ORD-10893,2025-02-17,CUST-1174,4K USB-C Monitor,Electronics,1.0,359.31,0.05,North America,Credit Card
+ORD-10894,2025-10-28,CUST-1327,Cotton Hoodie,Apparel,5.0,54.53,0.05,North America,Credit Card
+ORD-10895,2025-12-02,CUST-1017,Mechanical Keyboard,Electronics,4.0,88.99,0.1,North America,UPI / Digital Wallet
+ORD-10896,2025-05-06,CUST-1194,Wireless Noise-Canceling Headphones,Electronics,1.0,151.89,0.0,North America,UPI / Digital Wallet
+ORD-10897,2025-04-05,CUST-1163,Standing Desk Mat,Home & Office,1.0,48.04,0.15,Europe,PayPal
+ORD-10898,2025-03-29,CUST-1108,Smart Fitness Watch,Electronics,3.0,197.02,0.05,North America,Debit Card
+ORD-10899,2025-08-08,CUST-1025,4K USB-C Monitor,Electronics,1.0,338.67,0.0,Europe,Credit Card
+ORD-10900,2025-07-19,CUST-1053,Insulated Water Bottle,Sports & Outdoors,1.0,27.74,0.0,Latin America,PayPal
+ORD-10901,2025-04-29,CUST-1220,Smart Fitness Watch,Electronics,2.0,199.66,0.0,North America,PayPal
+ORD-10902,2025-01-22,CUST-1066,Yoga Mat Pro,Sports & Outdoors,2.0,43.81,0.15,Asia Pacific,Credit Card
+ORD-10903,2025-07-24,CUST-1042,Cotton Hoodie,Apparel,2.0,56.5,0.15,Latin America,Credit Card
+ORD-10904,2025-12-21,CUST-1029,Air Fryer 5L,Kitchen,1.0,114.01,0.1,Europe,Credit Card
+ORD-10905,2025-09-24,CUST-1036,Insulated Water Bottle,Sports & Outdoors,1.0,29.0,0.0,North America,Credit Card
+ORD-10906,2025-07-29,CUST-1349,Insulated Water Bottle,Sports & Outdoors,1.0,26.96,0.0,Asia Pacific,PayPal
+ORD-10907,2025-02-23,CUST-1058,Travel Backpack,Accessories,1.0,76.42,0.0,North America,Credit Card
+ORD-10908,2025-04-26,CUST-1272,Mechanical Keyboard,Electronics,3.0,91.43,0.15,North America,Credit Card
+ORD-10909,2025-05-13,CUST-1449,Smart Fitness Watch,Electronics,1.0,200.66,0.0,North America,PayPal
+ORD-10910,2025-11-01,CUST-1234,Standing Desk Mat,Home & Office,1.0,50.55,0.2,Europe,PayPal
+ORD-10911,2025-12-01,CUST-1095,Stainless Steel Coffee Maker,Kitchen,2.0,122.19,0.0,Europe,PayPal
+ORD-10912,2025-12-07,CUST-1069,Smart Fitness Watch,Electronics,1.0,195.16,0.15,Europe,Credit Card
+ORD-10913,2025-12-28,CUST-1048,Air Fryer 5L,Kitchen,1.0,114.32,0.05,Asia Pacific,Credit Card
+ORD-10914,2025-12-27,CUST-1259,Wireless Noise-Canceling Headphones,Electronics,1.0,152.58,0.05,Latin America,Debit Card
+ORD-10915,2025-12-20,CUST-1291,Cotton Hoodie,Apparel,1.0,54.37,0.0,Europe,Credit Card
+ORD-10916,2025-02-03,CUST-1384,4K USB-C Monitor,Electronics,1.0,339.34,0.15,Asia Pacific,Debit Card
+ORD-10917,2025-03-08,CUST-1321,Wireless Noise-Canceling Headphones,Electronics,1.0,149.66,0.1,Europe,Credit Card
+ORD-10918,2025-05-17,CUST-1047,Wireless Noise-Canceling Headphones,Electronics,1.0,155.46,0.0,North America,Credit Card
+ORD-10919,2025-08-19,CUST-1271,4K USB-C Monitor,Electronics,1.0,353.28,0.1,Asia Pacific,Credit Card
+ORD-10920,2025-02-16,CUST-1258,Mechanical Keyboard,Electronics,1.0,85.94,0.05,North America,UPI / Digital Wallet
+ORD-10921,2025-11-23,CUST-1428,Wireless Noise-Canceling Headphones,Electronics,1.0,146.12,0.0,Asia Pacific,PayPal
+ORD-10922,2025-09-11,CUST-1201,Mechanical Keyboard,Electronics,3.0,89.36,0.0,Europe,Credit Card
+ORD-10923,2025-08-16,CUST-1235,Smart Fitness Watch,Electronics,1.0,206.65,0.0,Latin America,PayPal
+ORD-10924,2025-03-20,CUST-1179,Ergonomic Office Chair,home & office ,2.0,249.05,0.1,North America,Debit Card
+ORD-10925,2025-04-26,CUST-1119,Ergonomic Office Chair,Home & Office,1.0,264.43,0.0,Latin America,UPI / Digital Wallet
+ORD-10926,2025-03-17,CUST-1325,Mechanical Keyboard,Electronics,1.0,90.66,0.15,Asia Pacific,Credit Card
+ORD-10927,2025-11-25,CUST-1226,Mechanical Keyboard,Electronics,1.0,89.1,0.05,Asia Pacific,Credit Card
+ORD-10928,2025-08-31,CUST-1337,Wireless Noise-Canceling Headphones,Electronics,1.0,150.99,0.1,Latin America,Debit Card
+ORD-10929,2025-10-22,CUST-1280,Wireless Noise-Canceling Headphones,Electronics,2.0,152.59,0.05,North America,PayPal
+ORD-10930,2025-05-13,CUST-1280,Smart Fitness Watch,Electronics,1.0,192.94,0.15,Europe,Credit Card
+ORD-10931,2025-06-11,CUST-1009,Insulated Water Bottle,Sports & Outdoors,1.0,27.4,0.05,North America,Credit Card
+ORD-10932,2025-06-24,CUST-1315,Travel Backpack,Accessories,2.0,72.51,0.1,North America,Credit Card
+ORD-10933,2025-10-30,CUST-1050,Cotton Hoodie,Apparel,1.0,55.03,0.0,North America,UPI / Digital Wallet
+ORD-10934,2025-11-03,CUST-1293,Standing Desk Mat,Home & Office,3.0,50.09,0.0,North America,UPI / Digital Wallet
+ORD-10935,2025-04-07,CUST-1173,Stainless Steel Coffee Maker,Kitchen,5.0,114.76,0.05,North America,PayPal
+ORD-10936,2025-12-17,CUST-1301,Mechanical Keyboard,Electronics,1.0,87.5,0.0,Asia Pacific,PayPal
+ORD-10937,2025-02-28,CUST-1134,Yoga Mat Pro,Sports & Outdoors,2.0,46.28,0.15,North America,Credit Card
+ORD-10938,2025-12-06,CUST-1024,Yoga Mat Pro,Sports & Outdoors,3.0,44.26,0.15,North America,Credit Card
+ORD-10939,2025-02-18,CUST-1198,Running Shoes,Apparel,3.0,98.62,0.0,Europe,UPI / Digital Wallet
+ORD-10940,2025-05-01,CUST-1006,Cotton Hoodie,Apparel,-1.0,57.12,0.2,North America,Credit Card
+ORD-10941,2025-11-23,CUST-1004,LED Desk Lamp,Home & Office,3.0,39.22,0.0,North America,Credit Card
+ORD-10942,2025-03-26,CUST-1433,Yoga Mat Pro,Sports & Outdoors,3.0,43.72,0.0,Asia Pacific,PayPal
+ORD-10943,2025-06-27,CUST-1170,Yoga Mat Pro,Sports & Outdoors,5.0,46.46,0.05,Europe,Credit Card
+ORD-10944,2025-07-11,CUST-1299,Mechanical Keyboard,Electronics,3.0,90.96,0.1,Europe,UPI / Digital Wallet
+ORD-10945,2025-04-23,CUST-1135,Cotton Hoodie,Apparel,,55.06,0.05,Latin America,UPI / Digital Wallet
+ORD-10946,2025-10-14,CUST-1063,Wireless Noise-Canceling Headphones,Electronics,2.0,147.86,0.15,Latin America,Debit Card
+ORD-10947,2025-11-24,CUST-1030,Travel Backpack,Accessories,3.0,74.48,0.1,Asia Pacific,PayPal
+ORD-10948,2025-12-01,CUST-1082,Yoga Mat Pro,Sports & Outdoors,1.0,46.24,0.1,North America,PayPal
+ORD-10949,2025-05-30,CUST-1327,Wireless Noise-Canceling Headphones,Electronics,1.0,149.0,0.1,North America,Credit Card
+ORD-10950,2025-08-11,CUST-1171,Air Fryer 5L,Kitchen,1.0,110.07,0.2,Latin America,Credit Card
+ORD-10951,2025-04-24,CUST-1377,Wireless Noise-Canceling Headphones,Electronics,2.0,144.02,0.15,Europe,Credit Card
+ORD-10952,2025-04-22,CUST-1040,Yoga Mat Pro,Sports & Outdoors,1.0,46.49,0.2,Europe,Credit Card
+ORD-10953,2025-03-18,CUST-1014,Yoga Mat Pro,Sports & Outdoors,1.0,43.43,0.1,Europe,Credit Card
+ORD-10954,2025-12-17,CUST-1379,Air Fryer 5L,Kitchen,1.0,110.24,0.0,Asia Pacific,Debit Card
+ORD-10955,2025-12-04,CUST-1100,Running Shoes,Apparel,1.0,97.1,0.0,Asia Pacific,Debit Card
+ORD-10956,2025-11-04,CUST-1407,Wireless Noise-Canceling Headphones,Electronics,1.0,155.21,0.05,Europe,UPI / Digital Wallet
+ORD-10957,2025-08-06,CUST-1294,Mechanical Keyboard,Electronics,1.0,90.45,0.05,Asia Pacific,Credit Card
+ORD-10958,2025-07-27,CUST-1274,LED Desk Lamp,Home & Office,1.0,39.89,0.2,North America,UPI / Digital Wallet
+ORD-10959,2025-08-11,CUST-1181,Wireless Noise-Canceling Headphones,Electronics,1.0,155.66,0.0,Latin America,UPI / Digital Wallet
+ORD-10960,2025-08-13,CUST-1356,LED Desk Lamp,Home & Office,5.0,41.06,0.1,Europe,Debit Card
+ORD-10961,2025-07-05,CUST-1011,4K USB-C Monitor,Electronics,1.0,335.93,0.1,North America,Credit Card
+ORD-10962,03/05/2025,CUST-1135,Ergonomic Office Chair,Home & Office,1.0,255.22,0.0,North America,Credit Card
+ORD-10963,2025-03-02,CUST-1263,LED Desk Lamp,Home & Office,3.0,40.08,0.0,Europe,Credit Card
+ORD-10964,12/20/2025,CUST-1088,Running Shoes,Apparel,2.0,94.72,0.05,Europe,PayPal
+ORD-10965,2025-07-24,CUST-1082,Mechanical Keyboard,Electronics,1.0,88.97,0.1,Europe,Debit Card
+ORD-10966,2025-12-20,CUST-1101,Cotton Hoodie,Apparel,1.0,56.18,0.0,North America,PayPal
+ORD-10967,2025-03-19,CUST-1374,LED Desk Lamp,Home & Office,1.0,39.67,0.0,Asia Pacific,Credit Card
+ORD-10968,2025-08-20,CUST-1415,Mechanical Keyboard,Electronics,3.0,87.01,0.0,North America,Credit Card
+ORD-10969,2025-04-07,CUST-1270,Standing Desk Mat,Home & Office,2.0,50.78,0.0,North America,Credit Card
+ORD-10970,2025-04-26,CUST-1017,LED Desk Lamp,Home & Office,1.0,40.01,0.1,Europe,Credit Card
+ORD-10971,2025-01-15,CUST-1198,4K USB-C Monitor,Electronics,1.0,351.31,0.1,Latin America,Debit Card
+ORD-10972,02/27/2025,CUST-1200,Standing Desk Mat,Home & Office,1.0,,0.05,North America,Debit Card
+ORD-10973,2025-12-11,CUST-1385,Smart Fitness Watch,Electronics,3.0,193.92,0.15,Europe,UPI / Digital Wallet
+ORD-10974,2025-05-23,CUST-1331,Ergonomic Office Chair,Home & Office,,253.92,0.0,Europe,Credit Card
+ORD-10975,2025-09-08,CUST-1423,Stainless Steel Coffee Maker,Kitchen,1.0,117.83,0.05,North America,Debit Card
+ORD-10976,2025-07-17,CUST-1355,LED Desk Lamp,Home & Office,5.0,41.44,0.1,North America,Credit Card
+ORD-10977,2025-06-22,CUST-1040,Running Shoes,Apparel,2.0,92.73,0.0,North America,Debit Card
+ORD-10978,2025-08-12,CUST-1412,4K USB-C Monitor,Electronics,2.0,345.62,0.1,North America,PayPal
+ORD-10979,2025-03-29,CUST-1101,Travel Backpack,Accessories,4.0,73.42,0.1,Asia Pacific,PayPal
+ORD-10980,2025-12-29,CUST-1387,Yoga Mat Pro,Sports & Outdoors,2.0,45.85,0.05,North America,Credit Card
+ORD-10981,2025-11-15,CUST-1286,Travel Backpack,Accessories,1.0,73.16,0.15, NORTH AMERICA,Credit Card
+ORD-10982,2025-10-24,CUST-1336,Running Shoes,Apparel,3.0,97.14,0.0,Europe,Credit Card
+ORD-10983,2025-07-19,CUST-1309,Smart Fitness Watch,Electronics,1.0,201.41,0.2,North America,Credit Card
+ORD-10984,2025-03-14,CUST-1005,Standing Desk Mat,Home & Office,2.0,50.13,0.0,Europe,Credit Card
+ORD-10985,2025-12-12,CUST-1249,Smart Fitness Watch,Electronics,5.0,197.07,0.05,Europe,PayPal
+ORD-10986,2025-05-31,CUST-1198,Yoga Mat Pro,Sports & Outdoors,1.0,46.1,0.2,North America,Debit Card
+ORD-10987,2025-01-24,CUST-1066,Stainless Steel Coffee Maker,Kitchen,1.0,120.84,0.2,Europe,Credit Card
+ORD-10988,2025-06-01,CUST-1152,4K USB-C Monitor,Electronics,2.0,344.18,0.0,North America,PayPal
+ORD-10989,2025-11-09,CUST-1333,Cotton Hoodie,Apparel,3.0,53.27,0.0,North America,PayPal
+ORD-10990,2025-09-13,CUST-1020,Smart Fitness Watch,Electronics,1.0,,0.05,North America,Credit Card
+ORD-10991,2025-10-27,CUST-1316,Stainless Steel Coffee Maker,Kitchen,3.0,121.78,0.05,Europe,Credit Card
+ORD-10992,2025-11-09,CUST-1338,Insulated Water Bottle,Sports & Outdoors,1.0,26.97,0.0,Asia Pacific,Debit Card
+ORD-10993,2025-04-09,CUST-1276,Wireless Noise-Canceling Headphones,Electronics,1.0,144.2,0.05,Asia Pacific,Credit Card
+ORD-10994,2025-12-13,CUST-1446,Stainless Steel Coffee Maker,Kitchen,1.0,116.73,0.05,Europe,Credit Card
+ORD-10995,2025-07-07,CUST-1020,Yoga Mat Pro,Sports & Outdoors,1.0,46.0,0.05,North America,PayPal
+ORD-10996,2025-09-19,CUST-1047,Wireless Noise-Canceling Headphones,Electronics,5.0,152.49,0.2,North America,Credit Card
+ORD-10997,2025-01-02,CUST-1148,Standing Desk Mat,Home & Office,1.0,50.32,0.0,North America,Credit Card
+ORD-10998,2025-12-30,CUST-1314,4K USB-C Monitor,Electronics,2.0,345.75,0.05,Latin America,Credit Card
+ORD-10999,2025-05-07,CUST-1068,Air Fryer 5L,Kitchen,2.0,108.27,0.05,North America,UPI / Digital Wallet
+ORD-11000,2025-01-29,CUST-1225,Smart Fitness Watch,Electronics,-1.0,194.99,0.05, LATIN AMERICA,PayPal
+ORD-11001,2025-07-15,CUST-1429,Cotton Hoodie,Apparel,2.0,57.13,0.1,Europe,Credit Card
+ORD-11002,2025-03-04,CUST-1352,Cotton Hoodie,Apparel,1.0,56.69,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-11003,2025-03-14,CUST-1441,Smart Fitness Watch,Electronics,1.0,198.3,0.15,Europe,PayPal
+ORD-11004,2025-09-17,CUST-1129,Mechanical Keyboard,Electronics,3.0,89.07,0.05,Asia Pacific,Credit Card
+ORD-11005,2025-06-20,CUST-1084,Stainless Steel Coffee Maker,Kitchen,1.0,114.91,0.1,North America,PayPal
+ORD-11006,2025-12-12,CUST-1348,Insulated Water Bottle,Sports & Outdoors,1.0,27.36,0.05,North America,Credit Card
+ORD-11007,2025-05-22,CUST-1103,LED Desk Lamp,Home & Office,2.0,40.03,0.0,North America,PayPal
+ORD-11008,2025-10-19,CUST-1396,Smart Fitness Watch,Electronics,2.0,206.46,0.0,Latin America,Credit Card
+ORD-11009,2025-07-16,CUST-1129,Wireless Noise-Canceling Headphones,Electronics,2.0,154.04,0.05,Asia Pacific,Credit Card
+ORD-11010,2025-09-27,CUST-1144,Travel Backpack,Accessories,2.0,72.84,0.0,North America,Credit Card
+ORD-11011,2025-09-05,CUST-1423,LED Desk Lamp,Home & Office,1.0,40.99,0.1,Asia Pacific,Credit Card
+ORD-11012,2025-07-20,CUST-1173,Running Shoes,Apparel,1.0,92.34,0.15,North America,Credit Card
+ORD-11013,2025-12-19,CUST-1287,Standing Desk Mat,Home & Office,1.0,50.84,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-11014,2025-06-01,CUST-1067,Cotton Hoodie,Apparel,4.0,56.88,0.15,Europe,Credit Card
+ORD-11015,2025-03-25,CUST-1403,Wireless Noise-Canceling Headphones,Electronics,5.0,155.36,0.1,North America,UPI / Digital Wallet
+ORD-11016,2025-10-03,CUST-1120,Smart Fitness Watch,Electronics,2.0,205.81,0.15,Europe,UPI / Digital Wallet
+ORD-11017,2025-11-23,CUST-1043,Cotton Hoodie,Apparel,1.0,53.82,0.0,North America,Credit Card
+ORD-11018,2025-01-19,CUST-1180,Cotton Hoodie,Apparel,4.0,56.21,0.05,Asia Pacific,Credit Card
+ORD-11019,2025-07-11,CUST-1012,Mechanical Keyboard,Electronics,2.0,90.13,0.05,Asia Pacific,Debit Card
+ORD-11020,2025-12-05,CUST-1100,Ergonomic Office Chair,Home & Office,4.0,253.63,0.1,Europe,Credit Card
+ORD-11021,2025-10-27,CUST-1002,LED Desk Lamp,Home & Office,2.0,39.02,0.1,North America,PayPal
+ORD-11022,2025-12-29,CUST-1353,LED Desk Lamp,Home & Office,1.0,39.63,0.2,North America,Credit Card
+ORD-11023,2025-08-11,CUST-1219,Smart Fitness Watch,Electronics,2.0,197.83,0.2,Europe,PayPal
+ORD-11024,2025-09-27,CUST-1349,Cotton Hoodie,Apparel,2.0,54.97,0.0,North America,Debit Card
+ORD-11025,2025-05-16,CUST-1193,4K USB-C Monitor,Electronics,1.0,358.5,0.15,North America,Credit Card
+ORD-11026,2025-12-19,CUST-1106,Insulated Water Bottle,Sports & Outdoors,1.0,28.11,0.2,North America,PayPal
+ORD-11027,2025-06-09,CUST-1440,Wireless Noise-Canceling Headphones,Electronics,2.0,152.43,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-11028,2025-10-23,CUST-1401,Wireless Noise-Canceling Headphones,Electronics,4.0,154.57,0.05,Europe,Credit Card
+ORD-11029,2025-06-23,CUST-1319,Air Fryer 5L,Kitchen,2.0,113.86,0.0,Europe,Debit Card
+ORD-11030,2025-08-23,CUST-1118,Mechanical Keyboard,Electronics,1.0,88.96,0.0,North America,Credit Card
+ORD-11031,2025-10-17,CUST-1441,Air Fryer 5L,Kitchen,1.0,109.89,0.0,Europe,UPI / Digital Wallet
+ORD-11032,2025-08-03,CUST-1271,Wireless Noise-Canceling Headphones,Electronics,1.0,151.37,0.0,Latin America,UPI / Digital Wallet
+ORD-11033,2025-12-09,CUST-1095,Cotton Hoodie,Apparel,1.0,56.93,0.05,North America,Debit Card
+ORD-11034,2025-06-29,CUST-1333,Insulated Water Bottle,Sports & Outdoors,,27.47,0.05,North America,Credit Card
+ORD-11035,2025-09-22,CUST-1030,Running Shoes,Apparel,,95.22,0.0,Asia Pacific,Credit Card
+ORD-11036,2025-06-01,CUST-1204,Smart Fitness Watch,Electronics,1.0,203.6,0.2,North America,Credit Card
+ORD-11037,2025-06-25,CUST-1337,Mechanical Keyboard,Electronics,2.0,90.22,0.0,North America,Debit Card
+ORD-11038,2025-07-08,CUST-1075,Ergonomic Office Chair,Home & Office,2.0,,0.0,North America,UPI / Digital Wallet
+ORD-11039,2025-03-02,CUST-1327,Stainless Steel Coffee Maker,Kitchen,4.0,121.15,0.05,North America,Credit Card
+ORD-11040,2025-02-13,CUST-1422,Mechanical Keyboard,Electronics,1.0,88.47,0.05,Asia Pacific,Credit Card
+ORD-11041,2025-09-29,CUST-1424,Wireless Noise-Canceling Headphones,Electronics,,151.79,0.1,Europe,Credit Card
+ORD-11042,2025-09-25,CUST-1030,Ergonomic Office Chair,Home & Office,3.0,260.12,0.1,Asia Pacific,Credit Card
+ORD-11043,2025-09-28,CUST-1189,4K USB-C Monitor,Electronics,1.0,342.28,0.1,North America,Credit Card
+ORD-11044,2025-01-10,,Ergonomic Office Chair,Home & Office,1.0,252.92,0.0,Europe,PayPal
+ORD-11045,2025-05-25,CUST-1115,Smart Fitness Watch,Electronics,3.0,201.18,0.0,Europe,PayPal
+ORD-11046,2025-04-03,CUST-1284,4K USB-C Monitor,Electronics,3.0,341.77,0.05,Latin America,Debit Card
+ORD-11047,2025-11-04,CUST-1097,Air Fryer 5L,Kitchen,1.0,107.55,0.0,Europe,Credit Card
+ORD-11048,2025-11-27,CUST-1405,Ergonomic Office Chair,Home & Office,1.0,256.78,0.1,Europe,UPI / Digital Wallet
+ORD-11049,2025-04-23,CUST-1091,Mechanical Keyboard,Electronics,4.0,86.46,0.1,Europe,PayPal
+ORD-11050,2025-09-29,,Stainless Steel Coffee Maker,Kitchen,3.0,116.66,0.05,Europe,PayPal
+ORD-11051,2025-03-04,CUST-1176,Yoga Mat Pro,Sports & Outdoors,2.0,46.54,0.05,North America,Credit Card
+ORD-11052,2025-05-05,CUST-1086,Ergonomic Office Chair,Home & Office,1.0,266.25,0.0,Europe,Debit Card
+ORD-11053,2025-03-08,CUST-1301,Stainless Steel Coffee Maker,Kitchen,1.0,120.19,0.15,Latin America,PayPal
+ORD-11054,2025-05-08,CUST-1069,Travel Backpack,Accessories,1.0,73.55,0.0,North America,Credit Card
+ORD-11055,2025-10-02,CUST-1441,Standing Desk Mat,Home & Office,2.0,48.85,0.0,North America,Credit Card
+ORD-11056,2025-12-10,CUST-1339,Cotton Hoodie,Apparel,2.0,55.47,0.2,Europe,UPI / Digital Wallet
+ORD-11057,2025-04-05,CUST-1300,Yoga Mat Pro,Sports & Outdoors,1.0,44.69,0.0,Asia Pacific,PayPal
+ORD-11058,2025-08-15,CUST-1049,Wireless Noise-Canceling Headphones,Electronics,3.0,147.21,0.0,Asia Pacific,Credit Card
+ORD-11059,2025-10-11,CUST-1414,LED Desk Lamp,Home & Office,1.0,40.49,0.1,North America,UPI / Digital Wallet
+ORD-11060,2025-12-20,CUST-1412,Insulated Water Bottle,Sports & Outdoors,1.0,27.13,0.0,Latin America,PayPal
+ORD-11061,2025-09-09,CUST-1402,Travel Backpack,Accessories,4.0,72.35,0.05,Europe,Credit Card
+ORD-11062,2025-04-27,CUST-1162,LED Desk Lamp,Home & Office,4.0,38.89,0.2,North America,UPI / Digital Wallet
+ORD-11063,2025-09-14,CUST-1076,Wireless Noise-Canceling Headphones,Electronics,1.0,145.65,0.0,North America,Credit Card
+ORD-11064,2025-05-23,CUST-1241,Stainless Steel Coffee Maker,Kitchen,2.0,116.62,0.15,Europe,Credit Card
+ORD-11065,2025-12-26,CUST-1345,Smart Fitness Watch,Electronics,2.0,205.23,0.05,North America,Credit Card
+ORD-11066,2025-06-22,CUST-1440,Insulated Water Bottle,Sports & Outdoors,4.0,28.52,0.1,Latin America,UPI / Digital Wallet
+ORD-11067,2025-10-05,CUST-1088,Standing Desk Mat,Home & Office,1.0,50.4,0.05,North America,UPI / Digital Wallet
+ORD-11068,2025-01-11,CUST-1347,Insulated Water Bottle,Sports & Outdoors,1.0,27.6,0.0,Europe,Debit Card
+ORD-11069,2025-06-22,CUST-1416,Running Shoes,Apparel,1.0,92.0,0.05,North America,PayPal
+ORD-11070,2025-12-01,CUST-1330,Air Fryer 5L,Kitchen,1.0,112.13,0.0,Latin America,Credit Card
+ORD-11071,2025-09-09,,Air Fryer 5L,kitchen ,4.0,109.24,0.05,North America,PayPal
+ORD-11072,2025-07-09,CUST-1447,Insulated Water Bottle,Sports & Outdoors,2.0,27.76,0.0,North America,Credit Card
+ORD-11073,2025-12-16,CUST-1317,Running Shoes,Apparel,1.0,96.46,0.05,Asia Pacific,Credit Card
+ORD-11074,2025-11-25,CUST-1135,Running Shoes,Apparel,2.0,91.44,0.0, LATIN AMERICA,UPI / Digital Wallet
+ORD-11075,2025-05-24,CUST-1142,Wireless Noise-Canceling Headphones,Electronics,1.0,154.43,0.0,Europe,UPI / Digital Wallet
+ORD-11076,2025-08-16,CUST-1419,Stainless Steel Coffee Maker,Kitchen,1.0,123.18,0.0,North America,PayPal
+ORD-11077,2025-07-27,CUST-1029,4K USB-C Monitor,Electronics,3.0,357.41,0.0,Europe,PayPal
+ORD-11078,2025-09-17,CUST-1316,Running Shoes,Apparel,1.0,92.82,0.0,Europe,Credit Card
+ORD-11079,2025-05-28,CUST-1263,Air Fryer 5L,Kitchen,2.0,112.04,0.1,North America,Credit Card
+ORD-11080,2025-04-22,CUST-1248,LED Desk Lamp,Home & Office,1.0,40.02,0.05,Europe,Credit Card
+ORD-11081,2025-12-10,CUST-1374,Smart Fitness Watch,Electronics,2.0,206.45,0.0,North America,Credit Card
+ORD-11082,2025-12-13,,Mechanical Keyboard,Electronics,3.0,90.75,0.1,North America,PayPal
+ORD-11083,2025-11-22,CUST-1358,Insulated Water Bottle,Sports & Outdoors,1.0,28.9,0.15,North America,Credit Card
+ORD-11084,2025-12-26,CUST-1389,Smart Fitness Watch,Electronics,1.0,204.1,0.0,Europe,UPI / Digital Wallet
+ORD-11085,2025-10-25,CUST-1054,Wireless Noise-Canceling Headphones,Electronics,1.0,146.46,0.0,Europe,PayPal
+ORD-11086,2025-11-01,,Running Shoes,Apparel,1.0,94.31,0.05,Europe,Debit Card
+ORD-11087,2025-10-31,CUST-1376,Yoga Mat Pro,Sports & Outdoors,1.0,,0.05,Europe,Credit Card
+ORD-11088,2025-07-23,CUST-1254,Smart Fitness Watch,Electronics,1.0,201.04,0.0,Latin America,PayPal
+ORD-11089,2025-07-14,CUST-1193,Mechanical Keyboard,Electronics,2.0,86.36,0.0,Europe,PayPal
+ORD-11090,2025-04-20,CUST-1398,Travel Backpack,Accessories,1.0,75.01,0.05,Asia Pacific,UPI / Digital Wallet
+ORD-11091,09/21/2025,CUST-1358,Insulated Water Bottle,Sports & Outdoors,1.0,28.73,0.05,Asia Pacific,UPI / Digital Wallet
+ORD-11092,2025-05-11,CUST-1428,Air Fryer 5L,Kitchen,1.0,109.99,0.1,Asia Pacific,PayPal
+ORD-11093,2025-04-28,CUST-1308,Mechanical Keyboard,Electronics,2.0,92.67,0.0,North America,Debit Card
+ORD-11094,2025-08-31,CUST-1007,Mechanical Keyboard,Electronics,3.0,90.62,0.0,North America,Credit Card
+ORD-11095,2025-06-26,CUST-1379,Wireless Noise-Canceling Headphones,Electronics,4.0,146.8,0.0,Europe,Debit Card
+ORD-11096,2025-04-12,CUST-1204,Insulated Water Bottle,Sports & Outdoors,4.0,28.33,0.05,North America,Credit Card
+ORD-11097,2025-11-15,CUST-1397,Wireless Noise-Canceling Headphones,Electronics,-1.0,155.24,0.1,Europe,Debit Card
+ORD-11098,2025-11-27,CUST-1210,Wireless Noise-Canceling Headphones,Electronics,1.0,154.35,0.1,North America,Credit Card
+ORD-11099,2025-03-21,CUST-1186,Insulated Water Bottle,Sports & Outdoors,1.0,28.65,0.0,Europe,Credit Card
+ORD-11100,2025-01-04,CUST-1227,Cotton Hoodie,Apparel,4.0,53.15,0.0,North America,UPI / Digital Wallet
+ORD-11101,2025-05-29,CUST-1089,Insulated Water Bottle,Sports & Outdoors,4.0,28.94,0.15,Europe,PayPal
+ORD-11102,2025-11-10,CUST-1260,LED Desk Lamp,Home & Office,2.0,39.64,0.1,Asia Pacific,PayPal
+ORD-11103,2025-11-21,CUST-1227,Standing Desk Mat,Home & Office,1.0,50.7,0.05,North America,Credit Card
+ORD-11104,2025-03-08,CUST-1230,LED Desk Lamp,Home & Office,1.0,39.83,0.0,North America,Credit Card
+ORD-11105,2025-11-03,CUST-1357,Mechanical Keyboard,Electronics,1.0,91.84,0.1,North America,Credit Card
+ORD-11106,2025-02-25,CUST-1346,Standing Desk Mat,Home & Office,2.0,50.68,0.1,Asia Pacific,UPI / Digital Wallet
+ORD-11107,2025-06-19,CUST-1029,LED Desk Lamp,Home & Office,2.0,41.23,0.0,Latin America,Credit Card
+ORD-11108,2025-12-31,CUST-1023,Stainless Steel Coffee Maker,Kitchen,2.0,114.3,0.05,North America,UPI / Digital Wallet
+ORD-11109,2025-04-01,CUST-1250,Cotton Hoodie,Apparel,1.0,55.8,0.1,North America,PayPal
+ORD-11110,2025-03-15,CUST-1232,Travel Backpack,Accessories,1.0,73.72,0.05,North America,UPI / Digital Wallet
+ORD-11111,2025-07-01,CUST-1387,Wireless Noise-Canceling Headphones,Electronics,1.0,150.74,0.05,Latin America,Credit Card
+ORD-11112,2025-09-12,CUST-1214,Ergonomic Office Chair,Home & Office,-1.0,256.22,0.0,Europe,Credit Card
+ORD-11113,2025-12-15,CUST-1278,Smart Fitness Watch,Electronics,4.0,205.12,0.0,North America,Debit Card
+ORD-11114,2025-12-27,CUST-1191,Ergonomic Office Chair,Home & Office,2.0,252.72,0.1,North America,PayPal
+ORD-11115,2025-02-02,CUST-1018,Mechanical Keyboard,Electronics,4.0,92.71,0.1,North America,Credit Card
+ORD-11116,2025-03-08,CUST-1130,Smart Fitness Watch,Electronics,1.0,207.58,0.0,North America,Credit Card
+ORD-11117,2025-11-08,CUST-1142,Yoga Mat Pro,Sports & Outdoors,1.0,45.88,0.05,Asia Pacific,PayPal
+ORD-11118,2025-05-03,CUST-1257,Standing Desk Mat,Home & Office,2.0,50.66,0.05,Europe,Debit Card
+ORD-11119,2025-12-03,CUST-1319,Cotton Hoodie,Apparel,1.0,56.65,0.1,Asia Pacific,Credit Card
+ORD-11120,09/28/2025,CUST-1248,Wireless Noise-Canceling Headphones,Electronics,1.0,148.41,0.0,Asia Pacific,Credit Card
+ORD-11121,2025-02-23,CUST-1187,Wireless Noise-Canceling Headphones,Electronics,3.0,151.52,0.05,Europe,Debit Card
+ORD-11122,2025-11-19,CUST-1093,Ergonomic Office Chair,Home & Office,4.0,249.11,0.1,North America,UPI / Digital Wallet
+ORD-11123,2025-03-25,CUST-1236,Wireless Noise-Canceling Headphones,Electronics,1.0,148.33,0.05,North America,PayPal
+ORD-11124,2025-07-01,CUST-1217,4K USB-C Monitor,Electronics,1.0,347.27,0.0,Asia Pacific,Credit Card
+ORD-11125,2025-08-19,CUST-1063,Travel Backpack,Accessories,1.0,77.22,0.05,Europe,Credit Card
+ORD-11126,2025-07-31,CUST-1374,Smart Fitness Watch,Electronics,1.0,198.82,0.0,Asia Pacific,PayPal
+ORD-11127,2025-10-05,CUST-1292,Smart Fitness Watch,Electronics,1.0,207.8,0.05,North America,Credit Card
+ORD-11128,2025-09-24,CUST-1294,Stainless Steel Coffee Maker,Kitchen,2.0,115.79,0.0,North America,Debit Card
+ORD-11129,2025-12-29,CUST-1117,Standing Desk Mat,Home & Office,1.0,47.98,0.1,Europe,Credit Card
+ORD-11130,2025-12-31,CUST-1392,Stainless Steel Coffee Maker,Kitchen,2.0,123.15,0.05,Europe,Credit Card
+ORD-11131,2025-08-06,CUST-1327,Ergonomic Office Chair,Home & Office,2.0,249.66,0.0,Europe,Credit Card
+ORD-11132,2025-02-15,CUST-1106,Running Shoes,Apparel,1.0,95.13,0.15,North America,Debit Card
+ORD-11133,2025-10-19,CUST-1229,Smart Fitness Watch,Electronics,1.0,196.16,0.05,North America,Credit Card
+ORD-11134,2025-12-26,CUST-1232,LED Desk Lamp,Home & Office,1.0,38.57,0.05,North America,Credit Card
+ORD-11135,2025-05-22,CUST-1445,Insulated Water Bottle,Sports & Outdoors,1.0,27.43,0.0,North America,PayPal
+ORD-11136,2025-07-16,CUST-1389,Running Shoes,Apparel,1.0,92.11,0.05,North America,UPI / Digital Wallet
+ORD-11137,2025-07-02,CUST-1440,Ergonomic Office Chair,Home & Office,1.0,260.32,0.0,North America,PayPal
+ORD-11138,2025-01-25,CUST-1155,Stainless Steel Coffee Maker,Kitchen,1.0,114.96,0.0,North America,UPI / Digital Wallet
+ORD-11139,2025-10-01,CUST-1415,Wireless Noise-Canceling Headphones,Electronics,2.0,154.66,0.05,Europe,PayPal
+ORD-11140,2025-06-05,CUST-1166,Smart Fitness Watch,Electronics,1.0,203.65,0.0,Latin America,Credit Card
+ORD-11141,2025-11-07,CUST-1058,Wireless Noise-Canceling Headphones,Electronics,2.0,145.62,0.1,Asia Pacific,PayPal
+ORD-11142,2025-11-19,CUST-1331,Insulated Water Bottle,Sports & Outdoors,2.0,28.63,0.1,Asia Pacific,Credit Card
+ORD-11143,2025-11-16,CUST-1058,Mechanical Keyboard,Electronics,1.0,88.26,0.0,Asia Pacific,PayPal
+ORD-11144,2025-06-29,CUST-1099,Insulated Water Bottle,Sports & Outdoors,1.0,27.68,0.0,Asia Pacific,PayPal
+ORD-11145,05/23/2025,CUST-1068,Wireless Noise-Canceling Headphones,Electronics,1.0,146.51,0.0,North America,PayPal
+ORD-11146,2025-10-26,CUST-1254,Running Shoes,Apparel,1.0,91.47,0.05,Europe,Credit Card
+ORD-11147,2025-11-11,CUST-1018,Running Shoes,Apparel,1.0,96.64,0.1,North America,Debit Card
+ORD-11148,2025-07-27,CUST-1041,Wireless Noise-Canceling Headphones,Electronics,1.0,144.47,0.0,North America,Credit Card
+ORD-11149,2025-12-05,CUST-1239,Wireless Noise-Canceling Headphones,Electronics,3.0,150.07,0.05,Asia Pacific,Debit Card
+ORD-11150,2025-03-10,CUST-1428,Wireless Noise-Canceling Headphones,Electronics,4.0,146.67,0.2,North America,Credit Card
+ORD-11151,2025-12-02,CUST-1164,Running Shoes,Apparel,1.0,93.28,0.0,Europe,Debit Card
+ORD-11152,2025-02-16,CUST-1182,4K USB-C Monitor,Electronics,1.0,353.47,0.0,Asia Pacific,PayPal
+ORD-11153,2025-03-15,CUST-1004,Stainless Steel Coffee Maker,Kitchen,1.0,120.85,0.1,Europe,Credit Card
+ORD-11154,2025-08-12,CUST-1205,LED Desk Lamp,Home & Office,3.0,40.91,0.1,Europe,Debit Card
+ORD-11155,2025-02-01,CUST-1186,Yoga Mat Pro,Sports & Outdoors,3.0,43.8,0.0,North America,Credit Card
+ORD-11156,2025-01-25,CUST-1366,Standing Desk Mat,Home & Office,1.0,50.16,0.0,Europe,Credit Card
+ORD-11157,2025-01-01,CUST-1122,Standing Desk Mat,Home & Office,1.0,49.76,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-11158,2025-07-06,CUST-1222,Travel Backpack,Accessories,1.0,76.04,0.0,Latin America,PayPal
+ORD-11159,2025-11-03,CUST-1338,Smart Fitness Watch,Electronics,1.0,195.79,0.0,Asia Pacific,Debit Card
+ORD-11160,2025-01-17,CUST-1215,Running Shoes,Apparel,2.0,92.96,0.0,Latin America,Credit Card
+ORD-11161,2025-09-24,CUST-1327,Wireless Noise-Canceling Headphones,Electronics,2.0,154.61,0.1,North America,Debit Card
+ORD-11162,2025-11-17,CUST-1170,LED Desk Lamp,Home & Office,3.0,39.92,0.0,Asia Pacific,PayPal
+ORD-11163,2025-03-21,CUST-1267,Running Shoes,Apparel,2.0,93.33,0.0,North America,Credit Card
+ORD-11164,2025-03-12,CUST-1353,Air Fryer 5L,Kitchen,1.0,112.53,0.0,Asia Pacific,PayPal
+ORD-11165,11/27/2025,CUST-1011,Insulated Water Bottle,Sports & Outdoors,3.0,28.19,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-11166,2025-11-17,CUST-1247,4K USB-C Monitor,Electronics,4.0,356.7,0.2,North America,Debit Card
+ORD-11167,2025-08-14,CUST-1356,LED Desk Lamp,Home & Office,3.0,40.75,0.0,North America,PayPal
+ORD-11168,2025-11-16,CUST-1227,Ergonomic Office Chair,Home & Office,3.0,268.33,0.15,Asia Pacific,UPI / Digital Wallet
+ORD-11169,2025-02-14,CUST-1081,Standing Desk Mat,Home & Office,1.0,49.06,0.05,North America,PayPal
+ORD-11170,2025-06-20,CUST-1258,LED Desk Lamp,Home & Office,1.0,38.96,0.05,Asia Pacific,Credit Card
+ORD-11171,2025-10-23,CUST-1312,Mechanical Keyboard,Electronics,1.0,90.19,0.0,Europe,Debit Card
+ORD-11172,2025-04-28,CUST-1124,Mechanical Keyboard,Electronics,3.0,86.99,0.05,Asia Pacific,UPI / Digital Wallet
+ORD-11173,2025-10-28,CUST-1176,4K USB-C Monitor,Electronics,1.0,359.67,0.05,Europe,Credit Card
+ORD-11174,2025-08-02,CUST-1356,Ergonomic Office Chair,Home & Office,4.0,266.32,0.0,North America,Credit Card
+ORD-11175,2025-10-27,CUST-1174,Smart Fitness Watch,Electronics,2.0,198.49,0.0,Europe,Credit Card
+ORD-11176,2025-07-17,CUST-1128,Running Shoes,Apparel,1.0,97.08,0.05,Europe,Debit Card
+ORD-11177,2025-06-10,CUST-1008,Air Fryer 5L,Kitchen,1.0,107.1,0.0,Asia Pacific,PayPal
+ORD-11178,2025-04-12,CUST-1054,Smart Fitness Watch,Electronics,1.0,199.99,0.1,Latin America,PayPal
+ORD-11179,2025-04-07,CUST-1012,Insulated Water Bottle,Sports & Outdoors,1.0,26.96,0.0,Europe,Debit Card
+ORD-11180,2025-10-27,CUST-1090,Running Shoes,Apparel,2.0,92.11,0.1,Asia Pacific,Credit Card
+ORD-11181,2025-02-27,CUST-1177,4K USB-C Monitor,Electronics,1.0,340.31,0.0,North America,Credit Card
+ORD-11182,2025-02-10,CUST-1321,Smart Fitness Watch,Electronics,3.0,198.5,0.1,North America,UPI / Digital Wallet
+ORD-11183,2025-03-24,CUST-1108,Wireless Noise-Canceling Headphones,Electronics,3.0,150.0,0.0,North America,Credit Card
+ORD-11184,2025-03-24,CUST-1317,Wireless Noise-Canceling Headphones,Electronics,2.0,146.62,0.0,Europe,Credit Card
+ORD-11185,2025-11-17,CUST-1241,Yoga Mat Pro,Sports & Outdoors,3.0,43.23,0.1,North America,Debit Card
+ORD-11186,2025-06-22,,Travel Backpack,Accessories,1.0,,0.0,Europe,Debit Card
+ORD-11187,2025-12-29,CUST-1433,Wireless Noise-Canceling Headphones,Electronics,1.0,155.53,0.05,North America,Credit Card
+ORD-11188,2025-03-07,CUST-1267,Insulated Water Bottle,Sports & Outdoors,3.0,28.97,0.2,North America,Credit Card
+ORD-11189,2025-09-24,CUST-1197,Wireless Noise-Canceling Headphones,Electronics,1.0,153.42,0.0,North America,Debit Card
+ORD-11190,2025-07-11,CUST-1197,Stainless Steel Coffee Maker,Kitchen,2.0,117.05,0.0,Asia Pacific,Credit Card
+ORD-11191,2025-06-20,CUST-1071,Insulated Water Bottle,Sports & Outdoors,1.0,27.71,0.0,Latin America,Credit Card
+ORD-11192,12/01/2025,CUST-1186,Ergonomic Office Chair,home & office ,2.0,256.41,0.1,North America,PayPal
+ORD-11193,2025-12-26,CUST-1110,Wireless Noise-Canceling Headphones,Electronics,2.0,150.06,0.05,North America,Credit Card
+ORD-11194,2025-11-30,CUST-1385,Stainless Steel Coffee Maker,Kitchen,1.0,122.12,0.15,Europe,Debit Card
+ORD-11195,2025-04-01,CUST-1176,Travel Backpack,Accessories,1.0,77.5,0.0,North America,Credit Card
+ORD-11196,2025-04-12,CUST-1146,4K USB-C Monitor,Electronics,2.0,358.12,0.05,Europe,PayPal
+ORD-11197,2025-09-25,CUST-1287,Smart Fitness Watch,Electronics,2.0,192.5,0.1,North America,UPI / Digital Wallet
+ORD-11198,2025-05-10,CUST-1354,Smart Fitness Watch,Electronics,1.0,198.84,0.15,North America,Credit Card
+ORD-11199,2025-10-22,CUST-1165,Stainless Steel Coffee Maker,Kitchen,4.0,120.35,0.15,Europe,UPI / Digital Wallet
+ORD-11178,2025-04-12,CUST-1054,Smart Fitness Watch,Electronics,1.0,199.99,0.1,Latin America,PayPal
+ORD-10865,2025-12-08,CUST-1385,Cotton Hoodie,Apparel,1.0,55.31,0.0,Europe,Credit Card
+ORD-10101,2025-10-10,CUST-1233,Stainless Steel Coffee Maker,Kitchen,1.0,121.83,0.0,North America,UPI / Digital Wallet
+ORD-10439,2025-09-16,CUST-1423,Insulated Water Bottle,Sports & Outdoors,0.0,28.12,0.0,Europe,PayPal
+ORD-10058,2025-03-08,CUST-1300,Standing Desk Mat,Home & Office,2.0,48.19,0.05,Asia Pacific,Credit Card
+ORD-11120,09/28/2025,CUST-1248,Wireless Noise-Canceling Headphones,Electronics,1.0,148.41,0.0,Asia Pacific,Credit Card
+ORD-10323,2025-08-13,CUST-1250,Yoga Mat Pro,Sports & Outdoors,5.0,43.66,0.1,Asia Pacific,Debit Card
+ORD-10974,2025-05-23,CUST-1331,Ergonomic Office Chair,Home & Office,,253.92,0.0,Europe,Credit Card
+ORD-10411,2025-09-23,CUST-1070,Yoga Mat Pro,Sports & Outdoors,3.0,44.67,0.05, NORTH AMERICA,PayPal
+ORD-10855,2025-07-19,CUST-1115,LED Desk Lamp,Home & Office,1.0,40.21,0.0,North America,PayPal
+ORD-10820,2025-01-24,CUST-1033,Air Fryer 5L,Kitchen,2.0,113.38,0.05,Europe,Debit Card
+ORD-10044,2025-11-19,CUST-1153,Ergonomic Office Chair,Home & Office,,265.19,0.15,North America,UPI / Digital Wallet
+ORD-10049,2025-03-08,CUST-1259,Cotton Hoodie,Apparel,2.0,55.36,0.0,North America,Credit Card
+ORD-10849,2025-12-22,CUST-1192,Mechanical Keyboard,Electronics,2.0,91.62,0.0,North America,PayPal
+ORD-10240,11/18/2025,CUST-1325,4K USB-C Monitor,Electronics,2.0,357.36,0.05,Asia Pacific,Credit Card
+ORD-10170,2025-05-11,CUST-1406,Wireless Noise-Canceling Headphones,Electronics,1.0,148.07,0.05,Asia Pacific,Credit Card
+ORD-10523,2025-09-06,CUST-1340,Stainless Steel Coffee Maker,Kitchen,2.0,117.12,0.0,Asia Pacific,UPI / Digital Wallet
+ORD-10765,2025-01-05,CUST-1389,Wireless Noise-Canceling Headphones,Electronics,1.0,150.1,0.0,Asia Pacific,Credit Card
+ORD-10838,2025-06-29,CUST-1178,Air Fryer 5L,Kitchen,1.0,107.73,0.0,Latin America,Credit Card
+ORD-10423,2025-01-25,CUST-1152,Wireless Noise-Canceling Headphones,Electronics,1.0,154.98,0.05,North America,Credit Card
+ORD-10380,2025-08-19,CUST-1003,Running Shoes,Apparel,1.0,93.92,0.15,Latin America,Credit Card
+ORD-10609,2025-07-08,CUST-1435,Wireless Noise-Canceling Headphones,Electronics,1.0,145.02,0.0,Asia Pacific,Debit Card
+ORD-10676,2025-12-11,CUST-1060,4K USB-C Monitor,Electronics,3.0,344.58,0.0,North America,Credit Card
+ORD-10344,2025-11-06,CUST-1093,LED Desk Lamp,Home & Office,1.0,40.28,0.05,Asia Pacific,Credit Card
+ORD-10109,2025-12-08,,Cotton Hoodie,Apparel,3.0,53.17,0.05,North America,Debit Card
